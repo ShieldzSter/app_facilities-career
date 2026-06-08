@@ -1,0 +1,4946 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Facilities Team and Onsite Operations Career Path</title>
+  <meta name="description" content="Interactive career pathing guide for student housing facilities and onsite operations roles.">
+  <style>
+    :root {
+      --bg: #f2f7f6;
+      --surface: #ffffff;
+      --surface-2: #eaf3f1;
+      --surface-3: #edf5fb;
+      --ink: #061927;
+      --muted: #516673;
+      --subtle: #7c8f99;
+      --line: #d2e0df;
+      --line-strong: #a8c0c4;
+      --navy: #031b2d;
+      --midnight: #001521;
+      --teal: #009f9b;
+      --teal-dark: #006b69;
+      --cyan: #2f9ced;
+      --green: #73b85a;
+      --amber: #f4b443;
+      --coral: #c75a48;
+      --blue: #0d4f9b;
+      --shadow: 0 20px 46px rgba(3, 27, 45, 0.12);
+      --shadow-soft: 0 12px 28px rgba(3, 27, 45, 0.08);
+      --radius: 8px;
+      --focus: 0 0 0 3px rgba(47, 156, 237, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 15% -5%, rgba(47, 156, 237, 0.12), transparent 28%),
+        linear-gradient(180deg, #f7fbfb 0%, var(--bg) 48%, #edf5f2 100%);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: var(--teal-dark);
+      text-decoration-color: rgba(0, 159, 155, 0.35);
+      text-underline-offset: 3px;
+    }
+
+    button,
+    select {
+      font: inherit;
+      letter-spacing: 0;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    select:focus-visible,
+    input:focus-visible,
+    a:focus-visible {
+      outline: none;
+      box-shadow: var(--focus);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 68px;
+      padding: 12px clamp(18px, 4vw, 42px);
+      background: rgba(247, 249, 248, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 225px;
+      color: var(--ink);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .brand svg,
+    .icon {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex: 1 1 auto;
+    }
+
+    .topnav a,
+    .header-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 8px 11px;
+      border-radius: var(--radius);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      background: transparent;
+    }
+
+    .topnav a:hover,
+    .header-action:hover {
+      color: var(--ink);
+      background: var(--surface);
+      border-color: var(--line);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      min-width: 170px;
+    }
+
+    main {
+      width: min(1440px, 100%);
+      margin: 0 auto;
+      padding: 26px clamp(16px, 3vw, 36px) 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(360px, 1.14fr);
+      gap: 22px;
+      align-items: stretch;
+      margin-bottom: 22px;
+    }
+
+    .hero-copy,
+    .property-visual,
+    .panel,
+    .role-card,
+    .toolbox,
+    .step-card,
+    .cert-card,
+    .curriculum-card,
+    .source-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-copy {
+      padding: clamp(24px, 4vw, 38px);
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #ffffff;
+      background:
+        linear-gradient(135deg, rgba(0, 21, 33, 0.98) 0%, rgba(3, 27, 45, 0.94) 58%, rgba(0, 107, 105, 0.88) 100%);
+      border-color: rgba(47, 156, 237, 0.2);
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      max-width: 760px;
+      font-size: 42px;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .hero-stat {
+      min-height: 90px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-stat strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .hero-stat span {
+      display: block;
+      color: rgba(255, 255, 255, 0.76);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .property-visual {
+      position: relative;
+      min-height: 340px;
+      overflow: hidden;
+      padding: 0;
+      background: var(--midnight);
+    }
+
+    .property-visual img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .visual-caption {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 0;
+    }
+
+    .visual-caption div {
+      min-height: 58px;
+      padding: 10px;
+      border-radius: var(--radius);
+      background: rgba(0, 21, 33, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+    }
+
+    .visual-caption strong,
+    .visual-caption span {
+      display: block;
+    }
+
+    .visual-caption strong {
+      color: #ffffff;
+      font-size: 13px;
+      line-height: 1.2;
+    }
+
+    .visual-section {
+      margin-top: 22px;
+    }
+
+    .image-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .image-card {
+      position: relative;
+      min-height: 380px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--midnight);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .role-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .image-card img,
+    .role-profile-card img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .image-card::after,
+    .role-profile-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 30%, rgba(0, 21, 33, 0.86) 100%);
+      pointer-events: none;
+    }
+
+    .image-card-body,
+    .role-profile-body {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 1;
+      color: #ffffff;
+    }
+
+    .image-card-body h3,
+    .role-profile-body h3 {
+      margin: 0 0 5px;
+      font-size: 20px;
+      line-height: 1.1;
+    }
+
+    .image-card-body p,
+    .role-profile-body p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .visual-role-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .role-profile-card {
+      position: relative;
+      display: block;
+      padding: 0;
+      color: inherit;
+      text-align: left;
+      min-height: 320px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--midnight);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .role-profile-card[aria-pressed="true"] {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(47, 156, 237, 0.18), var(--shadow-soft);
+    }
+
+    .role-media {
+      height: 210px;
+      margin: -2px -2px 14px;
+      overflow: hidden;
+      border-radius: var(--radius) var(--radius) 0 0;
+      background: var(--midnight);
+    }
+
+    .analytics-grid,
+    .analytics-layout {
+      display: grid;
+      width: 100%;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .analytics-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .chart-panel,
+    .table-panel {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .role-emphasis-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(360px, 0.7fr);
+      column-gap: 18px;
+      row-gap: 12px;
+      width: 100%;
+    }
+
+    .role-emphasis-panel h3,
+    .role-emphasis-panel > p,
+    .emphasis-summary,
+    .emphasis-hotspots {
+      grid-column: 1 / -1;
+    }
+
+    .emphasis-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .emphasis-card {
+      min-height: 104px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, #ffffff, var(--surface-2));
+    }
+
+    .emphasis-card strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-size: 21px;
+      line-height: 1.05;
+    }
+
+    .emphasis-card span {
+      display: block;
+      color: var(--teal-dark);
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .emphasis-card p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .emphasis-detail {
+      align-self: stretch;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, #f8fbfb, var(--surface-2));
+    }
+
+    .emphasis-detail h4 {
+      margin: 0 0 7px;
+      font-size: 17px;
+      line-height: 1.2;
+    }
+
+    .emphasis-detail p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .emphasis-spark {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+      align-items: end;
+      min-height: 96px;
+      margin-top: 12px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+    }
+
+    .spark-bar {
+      display: grid;
+      align-items: end;
+      gap: 5px;
+      min-height: 76px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .spark-bar span:first-child {
+      width: 100%;
+      min-height: 8px;
+      border-radius: 999px 999px 3px 3px;
+      background: linear-gradient(180deg, var(--cyan), var(--teal));
+    }
+
+    .emphasis-hotspots {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .emphasis-hotspot {
+      min-height: 78px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      color: var(--muted);
+      text-align: left;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.25;
+      white-space: normal;
+    }
+
+    .emphasis-hotspot strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .emphasis-hotspot[aria-pressed="true"] {
+      border-color: var(--teal);
+      background: rgba(0, 159, 155, 0.09);
+      box-shadow: 0 0 0 3px rgba(0, 159, 155, 0.12);
+    }
+
+    .chart-panel h3,
+    .table-panel h3 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      line-height: 1.2;
+    }
+
+    .chart-panel p,
+    .table-panel p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .bar-stack {
+      display: grid;
+      gap: 11px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 132px minmax(0, 1fr) 42px;
+      gap: 10px;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .bar-shell {
+      height: 13px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: #e5eef0;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--teal), var(--cyan));
+    }
+
+    .chart-legend {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .legend-chip {
+      padding: 9px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .role-table-wrap {
+      overflow: visible;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      width: 100%;
+    }
+
+    .role-table {
+      width: 100%;
+      min-width: 0;
+      table-layout: fixed;
+      border-collapse: collapse;
+      background: #ffffff;
+      font-size: 12px;
+    }
+
+    .role-table th,
+    .role-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+
+    .role-table th {
+      color: #ffffff;
+      background: var(--navy);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .role-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .visual-caption span {
+      margin-top: 3px;
+      color: rgba(255, 255, 255, 0.74);
+      font-size: 12px;
+      line-height: 1.25;
+    }
+
+    .toolbox {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) minmax(220px, 1fr) auto;
+      gap: 14px;
+      align-items: end;
+      padding: 16px;
+      margin-bottom: 0;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .path-builder-results {
+      margin-top: 12px;
+      margin-bottom: 18px;
+    }
+
+    #path-builder {
+      scroll-margin-top: 84px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    select {
+      min-height: 44px;
+      width: 100%;
+      padding: 0 38px 0 12px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: #ffffff;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .segmented button,
+    .role-node,
+    .tab-btn,
+    .small-btn,
+    .cert-card,
+    .hotspot,
+    .view-option,
+    .practice-option,
+    .accountability-option,
+    .metric-button {
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 14px;
+      white-space: nowrap;
+    }
+
+    .primary-btn {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    .secondary-btn:hover,
+    .primary-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) 470px;
+      gap: 18px;
+      align-items: start;
+      min-width: 0;
+    }
+
+    .panel {
+      padding: 18px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .panel-kicker {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .segmented {
+      display: inline-grid;
+      grid-auto-flow: column;
+      gap: 0;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .segmented button {
+      min-height: 38px;
+      padding: 0 12px;
+      border-width: 0 1px 0 0;
+      border-radius: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .segmented button:last-child {
+      border-right: 0;
+    }
+
+    .segmented button[aria-pressed="true"] {
+      background: var(--teal);
+      color: #ffffff;
+    }
+
+    .path-wrap {
+      max-width: 100%;
+      min-width: 0;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+
+    .path-map {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(7, minmax(104px, 1fr));
+      gap: 12px;
+      min-width: 820px;
+      padding: 8px 0 4px;
+    }
+
+    .path-map::before {
+      content: "";
+      position: absolute;
+      left: 54px;
+      right: 54px;
+      top: 73px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--green), var(--teal), var(--blue), var(--coral));
+      border-radius: 999px;
+      opacity: 0.35;
+    }
+
+    .role-node {
+      position: relative;
+      display: grid;
+      grid-template-rows: 34px minmax(58px, auto) 26px;
+      gap: 8px;
+      min-height: 142px;
+      padding: 14px;
+      text-align: left;
+      box-shadow: none;
+      transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+    }
+
+    .role-node:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+      border-color: var(--teal);
+    }
+
+    .role-node[aria-selected="true"] {
+      background: #f1fbf8;
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+    }
+
+    .node-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .node-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--surface-2);
+      color: var(--teal-dark);
+    }
+
+    .node-icon svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .node-title {
+      display: block;
+      min-height: 48px;
+      font-size: 16px;
+      line-height: 1.18;
+    }
+
+    .node-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .node-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .role-card {
+      position: sticky;
+      top: 86px;
+      padding: 18px;
+      max-height: 680px;
+      overflow: auto;
+      box-shadow: var(--shadow);
+    }
+
+    .role-card h2 {
+      margin: 0 0 6px;
+      font-size: 25px;
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    .role-card .role-band {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .role-summary {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      min-height: 38px;
+      padding: 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      color: #ffffff;
+      background: var(--teal-dark);
+      border-color: var(--teal-dark);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .detail-list li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 9px;
+      align-items: start;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.42;
+    }
+
+    .detail-list li::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      margin-top: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+    }
+
+    .detail-list li.amber::before {
+      background: var(--amber);
+      box-shadow: 0 0 0 3px rgba(240, 180, 41, 0.18);
+    }
+
+    .detail-list li.coral::before {
+      background: var(--coral);
+      box-shadow: 0 0 0 3px rgba(200, 79, 61, 0.14);
+    }
+
+    .readiness {
+      display: grid;
+      gap: 10px;
+    }
+
+    .check-row {
+      display: grid;
+      grid-template-columns: 22px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .check-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--teal);
+    }
+
+    .check-row span {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .progress-shell {
+      height: 10px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: #e6ede9;
+      margin: 8px 0 14px;
+    }
+
+    .progress-bar {
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--teal), var(--green));
+      transition: width 180ms ease;
+    }
+
+    .progress-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .section {
+      margin-top: 22px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      margin: 6px 0 0;
+      max-width: 760px;
+      color: var(--muted);
+    }
+
+    .path-results {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .steps-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .step-card {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 12px;
+      padding: 14px;
+      box-shadow: none;
+    }
+
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius);
+      background: var(--teal);
+      color: #ffffff;
+      font-weight: 900;
+    }
+
+    .step-card h3 {
+      margin: 0 0 5px;
+      font-size: 17px;
+      line-height: 1.2;
+    }
+
+    .step-card p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 27px;
+      padding: 0 8px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #ffffff;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .tag.required {
+      border-color: rgba(200, 79, 61, 0.35);
+      background: rgba(200, 79, 61, 0.08);
+      color: #8e3024;
+    }
+
+    .tag.recommended {
+      border-color: rgba(15, 118, 110, 0.28);
+      background: rgba(15, 118, 110, 0.08);
+      color: var(--teal-dark);
+    }
+
+    .gap-panel {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gap-panel h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .cert-grid {
+      display: block;
+      width: 100%;
+    }
+
+    .cert-layout {
+      display: grid;
+      width: 100%;
+      gap: 12px;
+    }
+
+    .cert-layout {
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: 14px;
+    }
+
+    .cert-list-panel {
+      position: static;
+      display: grid;
+      gap: 12px;
+      max-height: none;
+      overflow: visible;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .cert-legend {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .cert-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 30px;
+      padding: 5px 8px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 900;
+      background: var(--surface-2);
+    }
+
+    .cert-button-list {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .cert-card {
+      display: grid;
+      gap: 5px;
+      min-height: 102px;
+      padding: 12px;
+      box-shadow: none;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 160ms ease, transform 160ms ease, background 160ms ease;
+    }
+
+    .cert-card .small-note {
+      margin-top: 0;
+      padding-top: 0;
+      font-weight: 900;
+    }
+
+    .cert-card:hover,
+    .cert-card[aria-pressed="true"] {
+      border-color: var(--teal);
+      background: #f7fbfa;
+      transform: translateY(-1px);
+    }
+
+    .cert-card h3 {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .cert-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .cert-card a {
+      margin-top: auto;
+      padding-top: 14px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .cert-detail-panel {
+      position: static;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 0.42fr);
+      gap: 16px;
+      min-height: 0;
+      padding: 20px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .cert-detail-panel h3 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      line-height: 1.2;
+    }
+
+    .cert-detail-panel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .cert-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .cert-prep-card {
+      padding: 14px;
+      border: 1px solid rgba(0, 159, 155, 0.24);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(0, 159, 155, 0.08), #ffffff);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.42;
+    }
+
+    .cert-prep-card strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .cert-fact {
+      padding: 10px;
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .cert-fact strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .cert-level {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .cert-mark {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .cert-mark.required,
+    .cert-card.type-required {
+      background: var(--coral);
+    }
+
+    .cert-mark.conditional,
+    .cert-card.type-conditional {
+      background: var(--amber);
+    }
+
+    .cert-mark.recommended,
+    .cert-card.type-recommended {
+      background: var(--teal);
+    }
+
+    .cert-mark.leadership,
+    .cert-card.type-leadership {
+      background: var(--blue);
+    }
+
+    .cert-card.type-required,
+    .cert-card.type-conditional,
+    .cert-card.type-recommended,
+    .cert-card.type-leadership {
+      background: #ffffff;
+    }
+
+    .cert-card.type-required {
+      border-left: 6px solid var(--coral);
+    }
+
+    .cert-card.type-conditional {
+      border-left: 6px solid var(--amber);
+    }
+
+    .cert-card.type-recommended {
+      border-left: 6px solid var(--teal);
+    }
+
+    .cert-card.type-leadership {
+      border-left: 6px solid var(--blue);
+    }
+
+    .matrix {
+      display: grid;
+      grid-template-columns: 1.1fr repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .matrix > div {
+      min-height: 86px;
+      padding: 14px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .matrix > div:nth-child(4n) {
+      border-right: 0;
+    }
+
+    .matrix .head {
+      min-height: 48px;
+      background: var(--surface-2);
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    .matrix .role-label {
+      font-weight: 900;
+      background: #fbfcfc;
+    }
+
+    .matrix ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .matrix li {
+      margin-bottom: 6px;
+    }
+
+    .curriculum-detailed {
+      display: grid;
+      gap: 16px;
+    }
+
+    .band-head {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .band-head h3 {
+      margin: 0 0 8px;
+    }
+
+    .band-head p {
+      margin: 0;
+      max-width: 840px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .mini-segmented {
+      display: inline-grid;
+      grid-auto-flow: column;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #ffffff;
+      flex: 0 0 auto;
+    }
+
+    .mini-segmented button {
+      min-height: 36px;
+      padding: 0 12px;
+      border: 0;
+      border-right: 1px solid var(--line-strong);
+      border-radius: 0;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 900;
+      background: transparent;
+    }
+
+    .mini-segmented button:last-child {
+      border-right: 0;
+    }
+
+    .mini-segmented button[aria-pressed="true"] {
+      color: #ffffff;
+      background: var(--teal-dark);
+    }
+
+    .curriculum-band {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .curriculum-band h3 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      line-height: 1.2;
+    }
+
+    .curriculum-band > p {
+      margin: 0 0 14px;
+      max-width: 880px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .phase-grid,
+    .role-deep-grid,
+    .practice-grid,
+    .raci-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .phase-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .phase-visual,
+    .week-visual,
+    .practice-media-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--midnight);
+    }
+
+    .phase-visual {
+      height: 150px;
+      margin-bottom: 12px;
+    }
+
+    .phase-visual img,
+    .week-visual img,
+    .practice-media-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .week-card {
+      display: grid;
+      gap: 10px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .week-visual {
+      height: 126px;
+    }
+
+    .week-card h4 {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+
+    .calendar-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .calendar-month {
+      min-height: 210px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .calendar-month strong {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .hotspot {
+      display: flex;
+      width: 100%;
+      min-height: 34px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+      padding: 7px 8px;
+      border-radius: 7px;
+      background: #ffffff;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 900;
+      text-align: left;
+    }
+
+    .hotspot span {
+      color: var(--teal-dark);
+      font-size: 11px;
+      white-space: nowrap;
+    }
+
+    .hotspot[aria-pressed="true"] {
+      border-color: var(--teal);
+      background: rgba(15, 118, 110, 0.08);
+      color: var(--ink);
+    }
+
+    .calendar-detail,
+    .view-detail-panel,
+    .practice-detail,
+    .accountability-detail {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+    }
+
+    .calendar-detail h4,
+    .view-detail-panel h4,
+    .practice-detail h4,
+    .accountability-detail h4 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.2;
+    }
+
+    .role-deep-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .practice-grid,
+    .raci-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .phase-card,
+    .deep-card,
+    .practice-card,
+    .raci-card {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .phase-card {
+      border-top: 4px solid var(--teal);
+    }
+
+    .phase-card:nth-child(2n) {
+      border-top-color: var(--amber);
+    }
+
+    .phase-card:nth-child(3n) {
+      border-top-color: var(--green);
+    }
+
+    .phase-kicker,
+    .deep-kicker {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--teal-dark);
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .phase-card h4,
+    .deep-card h4,
+    .practice-card h4,
+    .raci-card h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+
+    .module-group {
+      margin-top: 10px;
+    }
+
+    .module-group strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .module-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .module-list li {
+      margin-bottom: 5px;
+    }
+
+    .gate-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .gate-tile {
+      position: relative;
+      min-height: 86px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .gate-tile strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .gate-timing {
+      display: inline-flex;
+      min-height: 24px;
+      align-items: center;
+      padding: 0 7px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.09);
+      color: var(--teal-dark);
+      font-weight: 900;
+    }
+
+    .gate-detail {
+      display: none;
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .gate-tile:hover,
+    .gate-tile:focus-within {
+      border-color: var(--teal);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gate-tile:hover .gate-detail,
+    .gate-tile:focus-within .gate-detail {
+      display: block;
+    }
+
+    .curriculum-split {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+
+    .view-list,
+    .practice-list,
+    .accountability-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .view-option,
+    .practice-option,
+    .accountability-option {
+      justify-content: flex-start;
+      min-height: 42px;
+      padding: 0 12px;
+      color: var(--muted);
+      text-align: left;
+      white-space: normal;
+    }
+
+    .view-option[aria-pressed="true"],
+    .practice-option[aria-pressed="true"],
+    .accountability-option[aria-pressed="true"] {
+      color: #ffffff;
+      background: var(--teal-dark);
+      border-color: var(--teal-dark);
+    }
+
+    .catalog-grid,
+    .cadence-grid,
+    .budget-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .catalog-card,
+    .cadence-card,
+    .budget-card {
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .catalog-card h5,
+    .cadence-card h5,
+    .budget-card h5 {
+      margin: 0 0 7px;
+      font-size: 15px;
+      line-height: 1.2;
+    }
+
+    .practice-shell,
+    .accountability-shell {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+
+    .practice-detail {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 240px;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .practice-copy {
+      min-width: 0;
+    }
+
+    .practice-media-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .practice-media-card,
+    .handout-tile {
+      position: relative;
+      display: block;
+      width: 100%;
+      min-height: 0;
+      aspect-ratio: 4 / 3;
+      max-height: 132px;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--midnight);
+      box-shadow: var(--shadow-soft);
+      text-align: left;
+    }
+
+    .practice-media-card::after,
+    .handout-tile::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 52%;
+      background: linear-gradient(180deg, transparent, rgba(0, 21, 33, 0.84));
+      pointer-events: none;
+    }
+
+    .practice-media-card strong,
+    .handout-tile strong {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 9px;
+      z-index: 1;
+      color: #ffffff;
+      font-size: 12px;
+      line-height: 1.2;
+    }
+
+    .handout-tile img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .handout-section {
+      display: grid;
+      gap: 14px;
+    }
+
+    .handout-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .service-card {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .service-card h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+
+    .service-card .phase-kicker {
+      color: var(--blue);
+    }
+
+    .accountability-shell {
+      grid-template-columns: 250px minmax(0, 1fr) 320px;
+    }
+
+    .accountability-step {
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .accountability-step strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .accountability-detail,
+    .kpi-detail-card {
+      animation: panelIn 240ms ease both;
+    }
+
+    .accountability-detail {
+      min-height: 260px;
+    }
+
+    .owner-badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      background: rgba(0, 159, 155, 0.1);
+      color: var(--teal-dark);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .kpi-panel {
+      display: grid;
+      gap: 10px;
+    }
+
+    .kpi-detail-card {
+      padding: 13px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--navy), var(--teal-dark));
+      color: #ffffff;
+    }
+
+    .kpi-detail-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .kpi-detail-card p {
+      margin: 0 0 8px;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    @keyframes panelIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .raci-chart-wrap {
+      margin-top: 14px;
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .raci-chart {
+      width: 100%;
+      min-width: 850px;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    .raci-chart th,
+    .raci-chart td {
+      padding: 10px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .raci-chart th {
+      color: #ffffff;
+      background: var(--navy);
+      font-size: 11px;
+      text-transform: uppercase;
+    }
+
+    .raci-chart th:first-child,
+    .raci-chart td:first-child {
+      text-align: left;
+      font-weight: 900;
+    }
+
+    .raci-chart td:last-child,
+    .raci-chart th:last-child {
+      border-right: 0;
+    }
+
+    .raci-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      min-height: 28px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-weight: 900;
+      background: var(--muted);
+    }
+
+    .raci-chip.r {
+      background: var(--teal);
+    }
+
+    .raci-chip.a {
+      background: var(--blue);
+    }
+
+    .raci-chip.c {
+      background: var(--amber);
+      color: var(--ink);
+    }
+
+    .raci-chip.i {
+      background: var(--subtle);
+    }
+
+    .raci-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .raci-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 30px;
+      padding: 4px 8px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      background: rgba(0, 21, 33, 0.78);
+    }
+
+    .lightbox[hidden] {
+      display: none;
+    }
+
+    .lightbox-panel {
+      position: relative;
+      display: grid;
+      gap: 10px;
+      width: min(1120px, 96vw);
+      max-height: 92vh;
+      padding: 14px;
+      border-radius: var(--radius);
+      background: #ffffff;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.38);
+    }
+
+    .lightbox-panel img {
+      display: block;
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: var(--radius);
+      background: #f5f7f7;
+    }
+
+    .lightbox-caption {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 1;
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .metric-button {
+      display: block;
+      min-height: 86px;
+      padding: 10px;
+      color: var(--muted);
+      text-align: left;
+      white-space: normal;
+      background: var(--surface-2);
+    }
+
+    .metric-button strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .metric-button[aria-pressed="true"] {
+      border-color: var(--teal);
+      background: rgba(15, 118, 110, 0.08);
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .accountability-detail .kpi-strip {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 10px 0 12px;
+    }
+
+    .kpi-pill {
+      padding: 10px;
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .kpi-pill strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .sources {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .source-card {
+      padding: 14px;
+      box-shadow: none;
+      min-height: 112px;
+    }
+
+    .source-card strong {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 14px;
+    }
+
+    .source-card a {
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .source-card p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .move-card {
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+    }
+
+    .move-card + .move-card {
+      margin-top: 9px;
+    }
+
+    .move-card strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+
+    .move-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.38;
+    }
+
+    .small-note {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .status-note {
+      min-height: 20px;
+      color: var(--teal-dark);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .small-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 34px;
+      padding: 0 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .small-btn:hover {
+      color: var(--ink);
+      border-color: var(--teal);
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 20px 0 4px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 1180px) {
+      .hero,
+      .workspace,
+      .path-results {
+        grid-template-columns: 1fr;
+      }
+
+      .role-card {
+        position: static;
+        min-height: auto;
+        max-height: none;
+        overflow: visible;
+      }
+
+      .sources,
+      .image-card-grid,
+      .visual-role-grid,
+      .phase-grid,
+      .week-grid,
+      .handout-grid,
+      .service-grid,
+      .calendar-grid,
+      .gate-grid,
+      .role-deep-grid,
+      .practice-grid,
+      .raci-grid,
+      .catalog-grid,
+      .cadence-grid,
+      .budget-grid,
+      .metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .calendar-layout,
+      .cert-detail-panel,
+      .role-emphasis-panel,
+      .curriculum-split,
+      .practice-shell,
+      .practice-detail,
+      .accountability-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-button-list {
+        grid-template-columns: repeat(3, minmax(170px, 1fr));
+      }
+
+      .role-progression-panel {
+        overflow: visible;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .topbar {
+        position: static;
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .brand,
+      .header-actions {
+        min-width: 0;
+      }
+
+      .topnav {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        overflow-x: visible;
+        padding-bottom: 4px;
+      }
+
+      .topnav a {
+        min-height: 34px;
+        padding: 0 9px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .hero-grid,
+      .visual-caption,
+      .toolbox,
+      .sources,
+      .image-card-grid,
+      .visual-role-grid,
+      .chart-legend,
+      .phase-grid,
+      .week-grid,
+      .emphasis-hotspots,
+      .emphasis-spark,
+      .handout-grid,
+      .service-grid,
+      .calendar-grid,
+      .gate-grid,
+      .role-deep-grid,
+      .practice-grid,
+      .raci-grid,
+      .catalog-grid,
+      .cadence-grid,
+      .budget-grid,
+      .metric-grid,
+      .kpi-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .band-head {
+        display: block;
+      }
+
+      .mini-segmented {
+        grid-auto-flow: row;
+        width: 100%;
+        margin-top: 12px;
+      }
+
+      .mini-segmented button {
+        border-right: 0;
+        border-bottom: 1px solid var(--line-strong);
+      }
+
+      .mini-segmented button:last-child {
+        border-bottom: 0;
+      }
+
+      .calendar-layout,
+      .cert-detail-panel,
+      .role-emphasis-panel,
+      .curriculum-split,
+      .practice-shell,
+      .practice-detail,
+      .accountability-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-legend {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-button-list,
+      .practice-media-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-detail-grid,
+      .cert-detail-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .lightbox {
+        padding: 12px;
+      }
+
+      .role-table {
+        font-size: 11px;
+      }
+
+      .role-table th,
+      .role-table td {
+        padding: 8px;
+      }
+
+      .gate-detail {
+        display: block;
+      }
+
+      .tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .property-visual img {
+        min-height: 300px;
+      }
+
+      .bar-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .matrix {
+        display: block;
+      }
+
+      .matrix > div {
+        border-right: 0;
+      }
+
+      .matrix .head {
+        display: none;
+      }
+
+      .matrix .role-label {
+        min-height: 46px;
+        color: #ffffff;
+        background: var(--teal-dark);
+      }
+    }
+
+    @media print {
+      .topbar,
+      .toolbox,
+      .segmented,
+      .tabs,
+      .small-btn,
+      .header-actions {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+      }
+
+      main {
+        padding: 0;
+      }
+
+      .hero,
+      .workspace,
+      .path-results,
+      .cert-grid,
+      .sources {
+        grid-template-columns: 1fr;
+      }
+
+      .role-card,
+      .panel,
+      .hero-copy,
+      .property-visual,
+      .cert-card,
+      .source-card,
+      .step-card {
+        box-shadow: none;
+      }
+
+      .role-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Facilities Career Path home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 21h18"></path>
+        <path d="M5 21V8l7-5 7 5v13"></path>
+        <path d="M9 21v-6h6v6"></path>
+        <path d="M8 10h2"></path>
+        <path d="M14 10h2"></path>
+      </svg>
+      <span>Facilities Career Path</span>
+    </a>
+    <nav class="topnav" aria-label="Page sections">
+      <a href="#career-map">Career Map</a>
+      <a href="#path-builder">Path Builder</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <div>
+          <h1 id="page-title">Facilities Team and Onsite Operations Career Path</h1>
+          <p>
+            A practical role map for student housing teams: see what each position owns,
+            what proof of readiness matters, and which training or credentials support the
+            next promotion or lateral move.
+          </p>
+        </div>
+        <div class="hero-grid" aria-label="Page summary">
+          <div class="hero-stat">
+            <strong>7</strong>
+            <span>mapped roles from Porter through regional and onsite leadership</span>
+          </div>
+          <div class="hero-stat">
+            <strong>4</strong>
+            <span>readiness layers: safety, systems, service, leadership</span>
+          </div>
+          <div class="hero-stat">
+            <strong>12 mo</strong>
+            <span>onboarding arc from foundational habits to strategic ownership</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="property-visual" aria-label="Student housing operations visual">
+        <img src="assets/career-map.png" alt="Career map graphic showing the facilities path from Porter through Regional Facilities Manager.">
+        <div class="visual-caption">
+          <div>
+            <strong>Resident Ready</strong>
+            <span>Make-ready, service quality, curb appeal</span>
+          </div>
+          <div>
+            <strong>Risk Controlled</strong>
+            <span>EHS, fair housing, emergency response</span>
+          </div>
+          <div>
+            <strong>Asset Led</strong>
+            <span>Budget, vendors, capital planning</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section visual-section" aria-labelledby="pillar-title">
+      <div class="section-head">
+        <div>
+          <h2 id="pillar-title">Readiness Pillars</h2>
+          <p>Use these visual anchors to connect the career path to the outcomes that matter most: resident experience, risk control, and strategic partnership.</p>
+        </div>
+      </div>
+      <div class="image-card-grid" aria-label="Readiness pillar graphics">
+        <article class="image-card">
+          <img src="assets/resident-ready.png" alt="Resident Ready role graphic.">
+          <div class="image-card-body">
+            <h3>Resident Ready</h3>
+            <p>Move-in quality, service follow-through, and first impressions.</p>
+          </div>
+        </article>
+        <article class="image-card">
+          <img src="assets/risk-controlled.png" alt="Risk Controlled role graphic.">
+          <div class="image-card-body">
+            <h3>Risk Controlled</h3>
+            <p>Safety, compliance, emergency response, and accountability.</p>
+          </div>
+        </article>
+        <article class="image-card">
+          <img src="assets/strategic-partnerships.png" alt="Strategic Partnerships role graphic.">
+          <div class="image-card-body">
+            <h3>Strategic Partnerships</h3>
+            <p>Vendor, university, ownership, and cross-functional alignment.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="toolbox" id="path-builder" aria-label="Path controls">
+      <div class="field">
+        <label for="currentRole">Current role</label>
+        <select id="currentRole"></select>
+      </div>
+      <div class="field">
+        <label for="targetRole">Target role</label>
+        <select id="targetRole"></select>
+      </div>
+      <button class="primary-btn" type="button" id="buildPathBtn">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m13 6 6 6-6 6"></path>
+        </svg>
+        Build path
+      </button>
+    </section>
+
+    <section class="section path-builder-results" aria-labelledby="path-results-title">
+      <div class="section-head">
+        <div>
+          <h2 id="path-results-title">Path Builder Results</h2>
+          <p>The selected move shows the shortest recommended path, evidence to gather, and credential gaps to discuss with a manager.</p>
+        </div>
+        <button class="secondary-btn" type="button" id="resetChecksBtn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7"></path>
+            <path d="M3 3v6h6"></path>
+          </svg>
+          Reset checks
+        </button>
+        <span class="status-note" id="resetStatus" aria-live="polite"></span>
+      </div>
+      <div class="path-results">
+        <div class="steps-grid" id="pathSteps"></div>
+        <aside class="gap-panel" id="gapPanel"></aside>
+      </div>
+    </section>
+
+    <section class="workspace" id="career-map" aria-labelledby="career-map-title">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="panel-kicker">Interactive role map</p>
+            <h2 class="panel-title" id="career-map-title">Promotion and lateral pathways</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="Move filter">
+            <button type="button" data-move-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-move-filter="promotion" aria-pressed="false">Promotion</button>
+            <button type="button" data-move-filter="lateral" aria-pressed="false">Lateral</button>
+          </div>
+        </div>
+        <div class="path-wrap" aria-label="Role path map">
+          <div class="path-map" id="roleMap"></div>
+        </div>
+      </div>
+
+      <aside class="role-card" id="roleDetail" aria-live="polite"></aside>
+    </section>
+
+    <section class="section visual-section" aria-labelledby="visual-profiles-title">
+      <div class="section-head">
+        <div>
+          <h2 id="visual-profiles-title">Role Profile Graphics</h2>
+          <p>These graphics give each role a clearer identity and connect individual growth to the full facilities career path.</p>
+        </div>
+      </div>
+      <div class="visual-role-grid" id="roleVisualGrid" aria-label="Role graphic gallery"></div>
+    </section>
+
+    <section class="section" id="analytics" aria-labelledby="analytics-title">
+      <div class="section-head">
+        <div>
+          <h2 id="analytics-title">Career Readiness Analytics</h2>
+          <p>Charts and tables help employees compare how the work changes as they move from service execution into supervision, budgeting, and regional leadership.</p>
+        </div>
+      </div>
+      <div class="analytics-layout">
+        <article class="chart-panel role-emphasis-panel">
+          <h3>Selected Role Emphasis</h3>
+          <p id="chartCaption">Role emphasis updates with the selected career-map role.</p>
+          <div class="emphasis-summary" id="emphasisSummary" aria-live="polite"></div>
+          <div class="bar-stack" id="readinessChart"></div>
+          <div class="emphasis-detail" id="emphasisDetail" aria-live="polite"></div>
+          <div class="emphasis-hotspots" id="emphasisHotspots" role="group" aria-label="Readiness emphasis details"></div>
+        </article>
+        <article class="table-panel role-progression-panel">
+          <h3>Role Progression Table</h3>
+          <p>A compact view of role focus, proof of readiness, and credential signals.</p>
+          <div class="role-table-wrap" id="roleComparisonTable"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certifications" aria-labelledby="cert-title">
+      <div class="section-head">
+        <div>
+          <h2 id="cert-title">Certification Ladder</h2>
+          <p>Use these as planning signals. Some are mandatory only when the work performed, local code, asset type, or company policy requires them.</p>
+        </div>
+      </div>
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <section class="section" id="curriculum" aria-labelledby="curriculum-title">
+      <div class="section-head">
+        <div>
+          <h2 id="curriculum-title">Detailed Curriculum Roadmap</h2>
+          <p>A deeper role-by-role view of onboarding, safety gates, hands-on practice, inventory discipline, preventive maintenance, and leadership application.</p>
+        </div>
+      </div>
+      <div class="curriculum-detailed" id="curriculumMatrix" aria-label="Detailed role curriculum"></div>
+    </section>
+
+    <section class="section" id="sources" aria-labelledby="sources-title">
+      <div class="section-head">
+        <div>
+          <h2 id="sources-title">Reference Links</h2>
+          <p>External references used for certification planning, plus the provided onboarding catalogs for company curriculum context.</p>
+        </div>
+      </div>
+      <div class="sources" id="sourceGrid"></div>
+    </section>
+
+    <footer>
+      Built for student housing career pathing. Verify state, local, asset-specific, and company requirements before assigning regulated work.
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+      <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close image preview">X</button>
+      <img id="lightboxImage" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script>
+    const icons = {
+      broom: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4 4 14"></path><path d="m7 17 5-5 5 5"></path><path d="M4 20h13"></path><path d="m13 5 6 6"></path></svg>',
+      wrench: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L4 17v3h3l5.7-5.7a4 4 0 0 0 5-5l-2.4 2.4-3-3z"></path></svg>',
+      tools: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6 4 4"></path><path d="M16 4h4v4"></path><path d="m14 10-8 8v2h2l8-8"></path><path d="M4 6l4 4"></path><path d="M6 4l4 4"></path></svg>',
+      lead: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V4"></path><path d="M6 4h8a4 4 0 0 1 0 8H6"></path><path d="M14 12l5 8"></path></svg>',
+      manager: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-8 0v2"></path><circle cx="12" cy="7" r="4"></circle><path d="M20 8v6"></path><path d="M23 11h-6"></path></svg>',
+      regional: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path><circle cx="7" cy="6" r="2"></circle><circle cx="12" cy="12" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>',
+      gm: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"></path><path d="M6 21V7l6-4 6 4v14"></path><path d="M9 10h6"></path><path d="M9 14h6"></path></svg>'
+    };
+
+    const roles = [
+      {
+        id: 'porter',
+        title: 'Porter',
+        band: 'Entry facilities support',
+        track: 'Facilities',
+        level: 1,
+        icon: 'broom',
+        summary: 'Owns daily curb appeal, common-area readiness, cleanliness, first-look inspections, and fast escalation of maintenance concerns.',
+        readiness: [
+          'Completes assigned common-area, grounds, trash, and curb appeal routines without repeated follow-up.',
+          'Uses Entrata Facilities or the approved workflow to document issues accurately.',
+          'Demonstrates safe work habits with PPE, chemicals, lifting, ladders, and golf cart use where applicable.',
+          'Communicates with residents and teammates professionally during high-traffic periods.'
+        ],
+        qualifications: [
+          'Reliable attendance and route completion',
+          'Basic facilities awareness and issue spotting',
+          'Resident-facing service judgment',
+          'Readiness to learn hand tools, work orders, and make-ready support'
+        ],
+        certs: [
+          { name: 'Fair Housing training', type: 'required', note: 'Internal compliance baseline for housing roles.' },
+          { name: 'Harassment prevention', type: 'required', note: 'Required internal compliance course.' },
+          { name: 'HazCom/GHS', type: 'required', note: 'Required before chemical use or exposure.' },
+          { name: 'Bloodborne Pathogens', type: 'required', note: 'Porter onboarding gate because cleanup work can involve potentially infectious material.' },
+          { name: 'PPE and Fire/EAP', type: 'required', note: 'Day 1 safety baseline: PPE, evacuation routes, muster points, alarms, and extinguisher locations.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for high-traffic common areas, incident response, and resident-facing support.' },
+          { name: 'OSHA 10-Hour', type: 'recommended', note: 'Good safety foundation before moving into hands-on maintenance.' }
+        ],
+        curriculum: [
+          'Fair Housing and harassment prevention',
+          'New Hire Orientation',
+          'Introduction to Entrata Facilities',
+          'HazCom/GHS, PPE, Fire/EAP, and Bloodborne Pathogens',
+          'Cleaning chemical storage, spill response, waste/recycling, and route quality',
+          'Sharpening Your Focus to Stay on Track',
+          'Golf cart safety where property requires it',
+          'Collaboration and emotional intelligence'
+        ]
+      },
+      {
+        id: 'tech1',
+        title: 'Facilities Technician I',
+        band: 'Entry maintenance technician',
+        track: 'Facilities',
+        level: 2,
+        icon: 'wrench',
+        summary: 'Handles routine resident work orders, make-ready tasks, preventive maintenance support, basic repairs, inventory habits, and safe field execution.',
+        readiness: [
+          'Completes routine work orders with clear notes, photos when needed, and proper resident follow-up.',
+          'Supports make-ready and preventive maintenance without missing safety steps or documentation.',
+          'Keeps tools, shop, inventory, keys, and parts organized to team standard.',
+          'Knows when to stop, make safe, and escalate HVAC, electrical, plumbing, mold, pest, or structural issues.'
+        ],
+        qualifications: [
+          'Basic hand and power tool competence',
+          'Make-ready, appliance, plumbing, electrical, and lock/key fundamentals',
+          'Entrata Facilities workflow fluency',
+          'Strong safety habits and customer service'
+        ],
+        certs: [
+          { name: 'HazCom/GHS and PPE', type: 'required', note: 'Required before chemical exposure and field task assignment.' },
+          { name: 'Fire Safety/EAP', type: 'required', note: 'Day 1 requirement covering evacuation, alarms, muster points, and emergency expectations.' },
+          { name: 'LOTO awareness', type: 'conditional', note: 'Required before servicing or maintaining equipment where hazardous energy may be present.' },
+          { name: 'Electrical safety awareness', type: 'conditional', note: 'Required before electrical task exposure; unqualified workers must know limits and escalation points.' },
+          { name: 'Fall protection fundamentals', type: 'conditional', note: 'Required before elevated work or ladder/scaffold-related assignments.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for incident response, especially during turns, on-call, and field work.' },
+          { name: 'EPA Section 608 Type I or Universal', type: 'conditional', note: 'Required before servicing refrigerant-containing equipment.' },
+          { name: 'OSHA 10-Hour', type: 'recommended', note: 'Hazard awareness for maintenance environments.' },
+          { name: 'CAMT track', type: 'recommended', note: 'Start preparing for the apartment maintenance credential.' }
+        ],
+        curriculum: [
+          'Scion overview and onboarding overview',
+          'Introduction to Entrata Facilities',
+          'Workshop organization and inventory management',
+          'Daily and weekly PAR-level inventory routines',
+          'Annual preventive maintenance support for HVAC, dryer vents, refrigerators, and bath exhaust fans',
+          'Warehouse safety, PPE, industrial hygiene',
+          'Electrical safety for unqualified persons',
+          'Slips, trips, falls, ladders, and portable power tools',
+          'Hazard Communication, GHS, heat stress, confined spaces'
+        ]
+      },
+      {
+        id: 'tech2',
+        title: 'Facilities Technician II',
+        band: 'Advanced maintenance technician',
+        track: 'Facilities',
+        level: 3,
+        icon: 'tools',
+        summary: 'Solves more complex service problems, mentors Technician I teammates, owns higher-risk work with correct certification, and protects resident experience during urgent calls.',
+        readiness: [
+          'Diagnoses recurring HVAC, appliance, plumbing, electrical, moisture, or access-control issues before replacing parts.',
+          'Closes work orders with durable repairs, accurate parts use, and low callback rates.',
+          'Guides newer technicians through safe troubleshooting and escalation decisions.',
+          'Supports turn, inspection, and emergency response plans without waiting for step-by-step direction.'
+        ],
+        qualifications: [
+          '18 to 24 months of proven apartment or student housing maintenance experience',
+          'Advanced troubleshooting and root-cause habits',
+          'Reliable on-call and emergency response judgment',
+          'Mentoring and quality-control mindset'
+        ],
+        certs: [
+          { name: 'EPA Section 608 Universal', type: 'conditional', note: 'Strongly preferred; required for applicable HVAC/refrigerant work.' },
+          { name: 'CPO', type: 'conditional', note: 'Needed if assigned to operate or supervise pool/spa operations where required.' },
+          { name: 'LOTO authorized training', type: 'conditional', note: 'Required before independently servicing equipment where stored energy must be controlled.' },
+          { name: 'Electrical Safety / NFPA 70E awareness', type: 'conditional', note: 'Needed before assigned electrical troubleshooting beyond basic replacement limits.' },
+          { name: 'Fall protection / aerial lift', type: 'conditional', note: 'Needed before elevated work, roof access, lift operation, or other height-related tasks.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for on-call, emergency response, turns, and field leadership.' },
+          { name: 'Head, neck, and back injury response', type: 'recommended', note: 'Recommended first-aid module focused on stabilization, emergency activation, and no-move guidance.' },
+          { name: 'CAMT', type: 'recommended', note: 'Apartment maintenance credential after experience and exam requirements.' },
+          { name: 'NATE or HVAC Excellence', type: 'recommended', note: 'Optional HVAC competency signal for advanced technicians.' }
+        ],
+        curriculum: [
+          'Preventive maintenance workflow and inspection quality',
+          'PAR-level inventory audits, reorder point discipline, and duplicate-bin prevention',
+          'Annual PM execution for refrigerators, dryer vents, bathroom exhaust fans, HVAC units, and cooling towers where applicable',
+          'Lockout/tagout, arc flash, hot work, fire prevention',
+          'Mold awareness, bloodborne pathogens, assistance animals',
+          'Customer Service Series for Maintenance',
+          'Scion Intelligence for Facilities where available',
+          'Lead/asbestos awareness when asset age requires it'
+        ]
+      },
+      {
+        id: 'lead',
+        title: 'Facilities Lead',
+        band: 'Working team lead',
+        track: 'Facilities',
+        level: 4,
+        icon: 'lead',
+        summary: 'Coordinates daily maintenance execution, supports coaching and quality checks, stabilizes turns and emergencies, and prepares for full facilities management.',
+        readiness: [
+          'Runs daily dispatch, priority setting, and follow-up without losing resident service quality.',
+          'Performs quality checks on make-ready, work orders, safety practices, and shop standards.',
+          'Coaches technicians in the moment and escalates people or compliance issues appropriately.',
+          'Coordinates vendors, parts, after-hours response, and property leadership updates.'
+        ],
+        qualifications: [
+          '2 or more years of maintenance experience with visible leadership behaviors',
+          'Strong grasp of work-order metrics, inventory, turns, and preventive maintenance',
+          'Can train, inspect, and correct without creating confusion',
+          'Ready for budget, procurement, and people-management exposure'
+        ],
+        certs: [
+          { name: 'EPA Section 608 Universal', type: 'conditional', note: 'Required if leading HVAC/refrigerant work directly.' },
+          { name: 'OSHA 30-Hour', type: 'recommended', note: 'Better fit for supervisors or workers with safety responsibility.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended before leading daily field response or after-hours coordination.' },
+          { name: 'JHA participation', type: 'recommended', note: 'Builds readiness for formal job hazard analysis ownership as a Facilities Manager.' },
+          { name: 'Incident reporting and near-miss response', type: 'required', note: 'Expected for all field leaders during Weeks 2-4 onboarding.' },
+          { name: 'CAMT', type: 'recommended', note: 'Strong maintenance leadership signal.' },
+          { name: 'CPO', type: 'conditional', note: 'Required where pool operations are assigned and local code requires it.' }
+        ],
+        curriculum: [
+          'Safety leadership and incident prevention',
+          'Quality-control walks for turns, shops, inventory rooms, and PM completion',
+          'Delegation, conflict resolution, and collaboration',
+          'Inventory, Coupa/procurement basics, and vendor coordination',
+          'Scion Intelligence work-order and PM reporting',
+          'Greenhouse or interviewing exposure for hiring support'
+        ]
+      },
+      {
+        id: 'fm',
+        title: 'Facilities Manager',
+        band: 'Property facilities owner',
+        track: 'Facilities',
+        level: 5,
+        icon: 'manager',
+        summary: 'Leads the property facilities program: people, vendors, turns, preventive maintenance, budget discipline, asset preservation, safety, and resident service outcomes.',
+        readiness: [
+          'Owns maintenance performance through work-order aging, make-ready quality, PM completion, safety, and resident feedback.',
+          'Partners with the General Manager on budget, CapEx, vendor scope, staffing, risk, and resident-impact priorities.',
+          'Leads, coaches, documents, and holds the team accountable through clear expectations.',
+          'Builds proactive property plans instead of only reacting to emergencies.'
+        ],
+        qualifications: [
+          '3 or more years of facilities/maintenance experience with team leadership',
+          'Budget, procurement, vendor, inspection, and capital planning fluency',
+          'Strong resident-service and university-stakeholder awareness',
+          'Can translate facility conditions into financial and operational decisions'
+        ],
+        certs: [
+          { name: 'CAMT or IFMA FMP', type: 'recommended', note: 'Credible maintenance or facilities management development path.' },
+          { name: 'OSHA 30-Hour', type: 'required', note: 'Program gate for Facilities Managers within 90 days.' },
+          { name: 'JHA oversight', type: 'required', note: 'Program gate within 60 days so managers can review job hazards and controls.' },
+          { name: 'Incident investigation', type: 'required', note: 'Program gate within 45 days for near-miss and incident response.' },
+          { name: 'Contractor pre-qualification', type: 'required', note: 'Program gate within 60 days for vendor safety and scope control.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for property leadership, emergency response, and resident-facing incidents.' },
+          { name: 'Head, neck, and back injury response', type: 'recommended', note: 'Recommended manager coaching module for field incidents and emergency activation.' },
+          { name: 'EPA Section 608 Universal', type: 'conditional', note: 'Needed if personally servicing covered HVAC/refrigerant equipment.' },
+          { name: 'EPA Lead RRP', type: 'conditional', note: 'Needed for covered pre-1978 renovation, repair, or painting work.' },
+          { name: 'CPO', type: 'conditional', note: 'Needed where property pool/spa operations require certified operators.' }
+        ],
+        curriculum: [
+          'Facilities foundational onboarding through 3 months',
+          'Scion Intelligence for Facilities',
+          'Site safety walkthrough protocol and job hazard analysis',
+          'Incident investigation, near-miss review, and stop-work authority',
+          'Annual PM program ownership and inventory/PAR accountability',
+          'Coupa procurement and supplier basics',
+          'Property budgeting fundamentals, P&L management, CapEx vs. OpEx, vendor bid review, and turn-cost forecasting',
+          'Lattice 101 for Managers and SMART goals',
+          'Emotional intelligence, diversity, and conflict resolution',
+          'Strategic performance: hiring, email etiquette, lead and asbestos awareness',
+          '3Ps performance: sustained financial growth, retention, and preferred-choice property conditions'
+        ]
+      },
+      {
+        id: 'rfm',
+        title: 'Regional Facilities Manager',
+        band: 'Regional facilities leader',
+        track: 'Regional Facilities',
+        level: 7,
+        icon: 'regional',
+        summary: 'Leads regional facilities consistency above the property General Manager level, audits performance, supports capital planning, develops Facilities Managers, and reduces risk across multiple communities.',
+        readiness: [
+          'Can diagnose portfolio trends from inspections, work-order metrics, CapEx needs, vendor performance, and safety incidents.',
+          'Coaches Facilities Managers without taking over their property ownership.',
+          'Builds scalable standards for turns, PMs, shops, emergency response, and asset preservation.',
+          'Communicates facility risk and investment tradeoffs clearly to operations, ownership, and leadership.'
+        ],
+        qualifications: [
+          '5 or more years of facilities leadership with multi-site or complex-asset exposure',
+          'Capital planning, bid review, vendor program, and risk management experience',
+          'Strong trainer-coach capability',
+          'Comfort partnering with GMs, regional operations, finance, and ownership'
+        ],
+        certs: [
+          { name: 'IFMA FMP', type: 'recommended', note: 'Strong knowledge foundation for facilities managers.' },
+          { name: 'IFMA CFM', type: 'recommended', note: 'Advanced credential for experienced facility professionals.' },
+          { name: 'OSHA 30-Hour', type: 'required', note: 'Expected safety leadership foundation for regional facilities oversight.' },
+          { name: 'Root cause analysis', type: 'recommended', note: 'Useful for incident trends, recurring failures, and portfolio corrective-action plans.' },
+          { name: 'ISO 45001 awareness', type: 'recommended', note: 'Helpful safety-management-system perspective for regional program maturity.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for regional incident response expectations and field leadership credibility.' },
+          { name: 'CAMT plus leadership', type: 'recommended', note: 'Useful apartment-maintenance credibility path.' }
+        ],
+        curriculum: [
+          'Portfolio inspection and standards calibration',
+          'RFM accountability for safety compliance, training execution, and operational onboarding consistency',
+          'CapEx planning and vendor scorecards',
+          'Safety program coaching and incident trend review',
+          'Financial decision-making and budget variance discussion',
+          'Manager development, succession planning, and escalation routines'
+        ]
+      },
+      {
+        id: 'gm',
+        title: 'General Manager',
+        band: 'Onsite operations leader',
+        track: 'Onsite Operations',
+        level: 6,
+        icon: 'gm',
+        summary: 'Owns the whole community operating result: financial performance, resident experience, leasing, university relationships, staffing, risk, and facilities partnership.',
+        readiness: [
+          'Connects facilities priorities to NOI, retention, reputation, leasing velocity, and stakeholder confidence.',
+          'Leads managers across functions with clear goals, coaching, follow-up, and hiring discipline.',
+          'Can read P&L, budget variance, staffing needs, bulk agreements, and resident-impact tradeoffs.',
+          'Partners with Facilities Manager or Regional Facilities Manager on asset risk before issues become resident-facing failures.'
+        ],
+        qualifications: [
+          'Strong onsite property management, student housing, or hospitality operations experience',
+          'Financial, leasing, resident experience, people leadership, and university relationship skills',
+          'Enough facilities literacy to prioritize asset decisions and support maintenance leadership',
+          'Comfort leading through peak turn, crisis response, and reputation-sensitive situations'
+        ],
+        certs: [
+          { name: 'CAM', type: 'recommended', note: 'Apartment manager credential for onsite property leadership.' },
+          { name: 'CAPS', type: 'recommended', note: 'Advanced portfolio credential when moving toward regional operations.' },
+          { name: 'Fair Housing training', type: 'required', note: 'Core compliance knowledge for housing operations.' },
+          { name: 'First Aid/CPR/AED', type: 'recommended', note: 'Recommended for resident-facing emergency response and property leadership.' },
+          { name: 'OSHA and safety program awareness', type: 'recommended', note: 'Useful for facilities partnership, risk triage, and incident escalation.' }
+        ],
+        curriculum: [
+          'Building Rapport Through Strong Collaboration',
+          'Selling With Confidence: Ask, Discover, Present, Document',
+          'Fair Housing protected classes and risky-language coaching',
+          'Bulk Agreements and university relationship planning',
+          'Interviewing: Doing It Right',
+          'Developing SMART goals and time management benchmark',
+          'Shifting from Managing to Directing a Team',
+          'Engaging a Multigenerational Workforce',
+          'Greenhouse 101',
+          'Profit & Loss Management and finance/budgeting benchmark'
+        ]
+      }
+    ];
+
+    const roleVisuals = {
+      porter: {
+        image: 'assets/porter.png',
+        tagline: 'The foundation of resident satisfaction.',
+        metrics: { Resident: 95, Risk: 62, Systems: 42, Leadership: 28, Budget: 10 },
+        proof: 'Route quality, cleanliness, chemical safety, issue escalation'
+      },
+      tech1: {
+        image: 'assets/facilities-tech-i.png',
+        tagline: 'Building skills and solving routine problems.',
+        metrics: { Resident: 78, Risk: 70, Systems: 68, Leadership: 32, Budget: 18 },
+        proof: 'Work-order quality, safe repairs, make-ready support, documentation'
+      },
+      tech2: {
+        image: 'assets/facilities-tech-ii.png',
+        tagline: 'Advanced skills for complex systems.',
+        metrics: { Resident: 76, Risk: 82, Systems: 88, Leadership: 48, Budget: 28 },
+        proof: 'Troubleshooting, PM ownership, low callbacks, mentoring'
+      },
+      lead: {
+        image: 'assets/facilities-lead.png',
+        tagline: 'Leading people and driving daily results.',
+        metrics: { Resident: 72, Risk: 86, Systems: 82, Leadership: 78, Budget: 42 },
+        proof: 'Daily dispatch, quality checks, coaching, safety leadership'
+      },
+      fm: {
+        image: 'assets/facilities-manager.png',
+        tagline: 'Overseeing operations, budgets, and teams.',
+        metrics: { Resident: 75, Risk: 90, Systems: 88, Leadership: 86, Budget: 82 },
+        proof: 'Team performance, PM completion, vendor control, budget discipline'
+      },
+      gm: {
+        image: 'assets/general-manager.png',
+        tagline: 'Whole-property leadership and strategic partnership.',
+        metrics: { Resident: 88, Risk: 72, Systems: 62, Leadership: 92, Budget: 90 },
+        proof: 'P&L ownership, resident outcomes, stakeholder alignment, staffing'
+      },
+      rfm: {
+        image: 'assets/regional-facilities-manager.png',
+        tagline: 'Regional facilities leadership and operational excellence.',
+        metrics: { Resident: 72, Risk: 94, Systems: 90, Leadership: 94, Budget: 88 },
+        proof: 'Portfolio standards, FM coaching, CapEx planning, audit trends'
+      },
+      director: {
+        image: 'assets/director-of-facilities.png',
+        tagline: 'Executive facilities strategy beyond the current role map.',
+        metrics: { Resident: 70, Risk: 96, Systems: 86, Leadership: 98, Budget: 95 },
+        proof: 'Enterprise strategy, regional talent, financial stewardship, asset value'
+      }
+    };
+
+    const emphasisDetails = {
+      Resident: {
+        title: 'Resident outcomes',
+        detail: 'How much the role directly shapes move-in readiness, service quality, curb appeal, comfort, and resident confidence.',
+        proof: 'Look for make-ready quality, response time, callback reduction, inspection results, and resident-impact notes.'
+      },
+      Risk: {
+        title: 'Risk control',
+        detail: 'How much the role owns safety habits, compliance gates, incident prevention, emergency response, and stop-work judgment.',
+        proof: 'Look for PPE use, HazCom/LOTO discipline, near-miss reporting, incident follow-up, and audit improvement.'
+      },
+      Systems: {
+        title: 'Operating systems',
+        detail: 'How much the role depends on work-order quality, preventive maintenance, inventory discipline, vendor process, and repeatable routines.',
+        proof: 'Look for clean notes, PM completion, PAR accuracy, vendor scope clarity, and reduced repeat failures.'
+      },
+      Leadership: {
+        title: 'People leadership',
+        detail: 'How much the role is expected to coach, prioritize, inspect work, communicate expectations, and create accountability through others.',
+        proof: 'Look for daily dispatch quality, coaching moments, team follow-through, escalation judgment, and succession readiness.'
+      },
+      Budget: {
+        title: 'Budget and asset value',
+        detail: 'How much the role influences spending decisions, vendor bids, CapEx versus OpEx thinking, forecasting, and long-term asset protection.',
+        proof: 'Look for variance explanations, repair-versus-replace logic, bid review, emergency-purchase reduction, and capital planning input.'
+      }
+    };
+
+    const certTypeMeta = {
+      required: { label: 'Required baseline', color: 'var(--coral)' },
+      conditional: { label: 'Conditional task gate', color: 'var(--amber)' },
+      recommended: { label: 'Recommended credential', color: 'var(--teal)' },
+      leadership: { label: 'Leadership pathway', color: 'var(--blue)' }
+    };
+
+    const moves = [
+      {
+        from: 'porter',
+        to: 'tech1',
+        type: 'promotion',
+        label: 'Build basic maintenance credibility',
+        evidence: ['Accurate issue spotting', 'Clean work areas', 'Intro to Entrata Facilities', 'Safety basics'],
+        certs: ['OSHA 10-Hour', 'Fair Housing']
+      },
+      {
+        from: 'tech1',
+        to: 'tech2',
+        type: 'promotion',
+        label: 'Move from task completion to troubleshooting',
+        evidence: ['Low callbacks', 'Make-ready quality', 'Safe escalation', 'Basic PM ownership'],
+        certs: ['EPA 608 as needed', 'CAMT path']
+      },
+      {
+        from: 'tech2',
+        to: 'lead',
+        type: 'promotion',
+        label: 'Add coaching and daily coordination',
+        evidence: ['Mentors Tech I', 'Runs priority lists', 'Quality checks', 'Emergency judgment'],
+        certs: ['OSHA 30-Hour recommended', 'CPO as needed']
+      },
+      {
+        from: 'lead',
+        to: 'fm',
+        type: 'promotion',
+        label: 'Own the property facilities program',
+        evidence: ['Dispatch and follow-up', 'Vendor coordination', 'Team accountability', 'Budget exposure'],
+        certs: ['CAMT or FMP', 'OSHA 30-Hour']
+      },
+      {
+        from: 'fm',
+        to: 'rfm',
+        type: 'promotion',
+        label: 'Scale from one property to portfolio standards',
+        evidence: ['CapEx planning', 'FM coaching', 'Portfolio audits', 'Vendor program discipline'],
+        certs: ['IFMA FMP', 'IFMA CFM for experienced leaders']
+      },
+      {
+        from: 'fm',
+        to: 'gm',
+        type: 'lateral',
+        label: 'Bridge from facilities ownership to whole-property operations',
+        evidence: ['P&L literacy', 'Budget variance storytelling', 'CapEx vs. OpEx decision-making', 'Vendor bid review', 'Resident experience leadership', 'University stakeholder partnership'],
+        certs: ['CAM recommended', 'Budgeting fundamentals', 'Fair Housing']
+      },
+      {
+        from: 'gm',
+        to: 'rfm',
+        type: 'promotion',
+        label: 'Advance from onsite operations into regional facilities oversight',
+        evidence: ['Facilities depth', 'CapEx and vendor fluency', 'Maintenance metrics', 'Asset risk communication'],
+        certs: ['IFMA FMP', 'OSHA 30-Hour', 'Root cause analysis']
+      }
+    ];
+
+    const certifications = [
+      {
+        name: 'EPA Section 608',
+        level: 'Conditional requirement',
+        category: 'required',
+        description: 'Required before maintaining, servicing, repairing, or disposing of covered refrigerant equipment. Universal is the strongest apartment-maintenance target.',
+        source: 'https://www.epa.gov/section608/section-608-technician-certification'
+      },
+      {
+        name: 'OSHA 10-Hour / 30-Hour',
+        level: 'Safety training card',
+        category: 'recommended',
+        description: 'OSHA 10 supports field hazard awareness. OSHA 30 is the stronger supervisor and manager pathway and is a program gate for Facilities Managers.',
+        source: 'https://www.osha.gov/training/outreach'
+      },
+      {
+        name: 'HazCom / GHS',
+        level: 'Required before exposure',
+        category: 'required',
+        description: 'Required before chemical use or exposure. Includes labels, safety data sheets, pictograms, storage, and spill response expectations.',
+        source: 'https://www.osha.gov/hazcom'
+      },
+      {
+        name: 'Bloodborne Pathogens',
+        level: 'Required for Porter track',
+        category: 'required',
+        description: 'Critical for cleanup work, trash rooms, restrooms, sharps, bodily fluids, and any task with potential exposure to blood or other infectious material.',
+        source: 'https://www.osha.gov/bloodborne-pathogens'
+      },
+      {
+        name: 'First Aid / CPR / AED',
+        level: 'Recommended response credential',
+        category: 'recommended',
+        description: 'Recommended for Porters, Technicians, Leads, Managers, GMs, and RFMs because student housing teams are often first on scene for resident or employee incidents.',
+        source: 'https://www.redcross.org/take-a-class/cpr'
+      },
+      {
+        name: 'Head, Neck, and Back Injury Response',
+        level: 'Recommended first-aid module',
+        category: 'recommended',
+        description: 'Recommended add-on topic covering scene safety, emergency activation, no-move guidance, stabilization basics, and documentation after falls or impacts.',
+        source: 'https://www.osha.gov/medical-first-aid'
+      },
+      {
+        name: 'Lockout/Tagout',
+        level: 'Conditional task gate',
+        category: 'required',
+        description: 'Required before servicing or maintaining equipment where hazardous energy must be controlled, including applicable HVAC, mechanical, and electrical work.',
+        source: 'https://www.osha.gov/control-hazardous-energy'
+      },
+      {
+        name: 'Electrical Safety / NFPA 70E Awareness',
+        level: 'Conditional task gate',
+        category: 'required',
+        description: 'Needed before electrical troubleshooting beyond basic limits. Clarifies qualified versus unqualified work, shock risk, arc flash awareness, and escalation.',
+        source: 'https://www.osha.gov/electrical'
+      },
+      {
+        name: 'Fall Protection / Aerial Lift',
+        level: 'Conditional task gate',
+        category: 'required',
+        description: 'Needed before elevated work, roof access, lift operation, ladder-intensive work, or assignments where fall hazards are present.',
+        source: 'https://www.osha.gov/fall-protection'
+      },
+      {
+        name: 'PPE and Fire/EAP',
+        level: 'Day 1 safety baseline',
+        category: 'required',
+        description: 'Covers PPE selection, use, care, evacuation routes, muster points, alarms, extinguisher locations, and site-specific hazards.',
+        source: 'https://www.osha.gov/personal-protective-equipment'
+      },
+      {
+        name: 'Certified Pool & Spa Operator',
+        level: 'Conditional property need',
+        category: 'required',
+        description: 'Use when the property operates pools or spas and local health code, company policy, or operating model requires a certified operator.',
+        source: 'https://www.phta.org/main-navigation-tree/education-certification/certification/certified-pool-spa-operator-cpo/'
+      },
+      {
+        name: 'CAMT',
+        level: 'Apartment maintenance credential',
+        category: 'recommended',
+        description: 'NAAEI apartment-maintenance credential path for maintenance technicians, porters, housekeepers, and technical service personnel.',
+        source: 'https://www.naahq.org/sites/default/files/2024-07/CAMT%20Candidate%20Handbook-%20July24%20Rev12.pdf'
+      },
+      {
+        name: 'IFMA FMP',
+        level: 'Facilities management foundation',
+        category: 'recommended',
+        description: 'Good development path for Facilities Managers and Regional Facilities Managers. Covers finance, operations, leadership, strategy, and project management.',
+        source: 'https://www.ifma.org/credentials/facility-management-professional-fmp/'
+      },
+      {
+        name: 'IFMA CFM',
+        level: 'Advanced facilities credential',
+        category: 'recommended',
+        description: 'Advanced credential for experienced facility professionals, most relevant for Regional Facilities Manager or senior facilities leadership paths.',
+        source: 'https://www.ifma.org/credentials/certified-facility-manager-cfm/'
+      },
+      {
+        name: 'EPA Lead RRP',
+        level: 'Conditional regulated work',
+        category: 'required',
+        description: 'Required when covered renovation, repair, or painting work disturbs lead-based paint in pre-1978 housing or child-occupied facilities.',
+        source: 'https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules'
+      },
+      {
+        name: 'CAM / CAPS',
+        level: 'Onsite and portfolio operations',
+        category: 'recommended',
+        description: 'NAAEI credentials supporting onsite manager and multi-site or portfolio growth. Strong fit for General Manager and regional operations pathways.',
+        source: 'https://www.naahq.org/sites/default/files/naa-documents/education/candidate_handbook_013019.pdf'
+      },
+      {
+        name: 'Incident Investigation / JHA',
+        level: 'Manager program gate',
+        category: 'required',
+        description: 'Facilities Managers should complete incident investigation within 45 days and job hazard analysis oversight within 60 days.',
+        source: '#curriculum'
+      },
+      {
+        name: 'IICRC Floor or Carpet Care',
+        level: 'Recommended specialty',
+        category: 'recommended',
+        description: 'Useful for Porters, Leads, and Managers who oversee carpet, floor care, extraction, deep cleans, and turn-quality standards.',
+        source: 'https://iicrc.org/iicrc-certifications/'
+      },
+      {
+        name: 'Root Cause / ISO 45001 Awareness',
+        level: 'Regional development',
+        category: 'recommended',
+        description: 'Recommended for RFMs who need to turn incidents, repeat failures, audit findings, and safety trends into portfolio corrective action.',
+        source: '#curriculum'
+      }
+    ];
+
+    const certificationPlans = {
+      'EPA Section 608': {
+        audience: 'Technician I/II, Leads, and Managers who service or supervise covered refrigerant equipment.',
+        time: 'Plan 8 to 20 hours of prep depending on HVAC experience; test time varies by provider and certification type.',
+        test: 'Proctored exam with Core plus Type I, II, III, or Universal sections. Universal means passing Core and all three type sections.',
+        prep: 'Start with refrigerant safety, leak repair rules, recovery practices, cylinder handling, and practice tests by section. Pair study with HVAC PM shadowing.'
+      },
+      'OSHA 10-Hour / 30-Hour': {
+        audience: 'OSHA 10 for Porter and Technician tracks; OSHA 30 for Leads, Facilities Managers, and RFMs.',
+        time: 'OSHA 10 is at least 10 instructional hours. OSHA 30 is at least 30 instructional hours and usually works best over several days.',
+        test: 'Outreach courses typically include module quizzes and final knowledge checks. OSHA cards are training cards, not professional certifications.',
+        prep: 'Schedule in blocks, connect each topic to site hazards, and review near misses, PPE, HazCom, LOTO, and fall risks after each module.'
+      },
+      'HazCom / GHS': {
+        audience: 'All roles before chemical exposure, especially Porters and Technicians.',
+        time: 'Usually a short required module plus site walkthrough; refresh whenever chemical inventory, labels, or SDS process changes.',
+        test: 'Internal LMS assessment or supervisor verification that the employee can read labels, find SDS, and store chemicals correctly.',
+        prep: 'Use the actual chemical storage area, labels, SDS binder or digital SDS system, spill kit, and PPE examples during training.'
+      },
+      'Bloodborne Pathogens': {
+        audience: 'Porters upon hire; recommended awareness for field responders and anyone handling cleanup tasks.',
+        time: 'Typically 30 to 90 minutes plus site-specific exposure-control discussion.',
+        test: 'Internal LMS assessment or provider completion record; verify employee knows what to do before touching potential exposure materials.',
+        prep: 'Practice identify-isolate-report, glove use, sharps avoidance, cleanup escalation, and documentation expectations.'
+      },
+      'First Aid / CPR / AED': {
+        audience: 'Recommended for all field and leadership roles in student housing.',
+        time: 'Often 2 to 5 hours depending on blended, classroom, CPR/AED, and first-aid format.',
+        test: 'Skills check and/or written knowledge check from the training provider.',
+        prep: 'Choose a recognized provider, schedule renewals before expiration, and add scenario practice for falls, heat stress, cuts, and resident incidents.'
+      },
+      'Head, Neck, and Back Injury Response': {
+        audience: 'Recommended for Porters, Technicians, Leads, FMs, GMs, and RFMs who may be first on scene after a fall or impact.',
+        time: 'Add 20 to 45 minutes to first-aid refreshers or safety huddles.',
+        test: 'No separate external exam required unless bundled by provider; verify no-move guidance, emergency activation, and documentation.',
+        prep: 'Use roleplay: secure area, call emergency support, avoid moving the person, monitor condition, document facts, and notify leadership.'
+      },
+      'Lockout/Tagout': {
+        audience: 'Technicians, Leads, and Managers before servicing equipment with hazardous energy exposure.',
+        time: 'Plan 1 to 3 hours for awareness; more for authorized employee training and site-specific procedure review.',
+        test: 'Knowledge check plus supervisor verification of lock, tag, release, and restart sequence on applicable equipment.',
+        prep: 'Use actual equipment examples, written procedures, stored-energy examples, and a supervised practice demonstration.'
+      },
+      'Electrical Safety / NFPA 70E Awareness': {
+        audience: 'Technicians and leaders before electrical troubleshooting or exposure to electrical hazards.',
+        time: 'Awareness modules may take 1 to 2 hours; qualified-person training is more extensive and task-specific.',
+        test: 'Internal or provider assessment; manager verifies qualified versus unqualified work limits.',
+        prep: 'Focus on stop points: de-energize, escalate, use PPE, avoid live work, identify panels, and document electrical hazards.'
+      },
+      'Fall Protection / Aerial Lift': {
+        audience: 'Technicians and Leads before elevated work, roof access, lift use, or other fall exposure.',
+        time: 'Awareness may take 1 to 2 hours; aerial lift operator training requires additional practical evaluation.',
+        test: 'Knowledge check plus practical lift or elevated-work verification where applicable.',
+        prep: 'Use site examples: ladders, roofs, lifts, anchor points, weather, spotters, and rescue/escalation steps.'
+      },
+      'PPE and Fire/EAP': {
+        audience: 'All employees on Day 1 or Week 1.',
+        time: 'Usually 30 to 60 minutes plus a site tour.',
+        test: 'Supervisor verifies PPE selection/use/care and emergency route knowledge; LMS acknowledgement may be required.',
+        prep: 'Walk evacuation routes, muster points, alarm panels, extinguishers, PPE storage, chemical storage, and restricted zones.'
+      },
+      'Certified Pool & Spa Operator': {
+        audience: 'Required where pool/spa duties or local code/company policy require certified operators.',
+        time: 'Often 14 to 16 hours depending on format and provider.',
+        test: 'Provider exam covering water chemistry, filtration, disinfection, safety, and operations.',
+        prep: 'Pair study with property pool logs, chemical storage, local health requirements, and supervisor review of daily readings.'
+      },
+      'CAMT': {
+        audience: 'Technicians, Leads, and maintenance employees building apartment-maintenance credibility.',
+        time: 'Plan multi-session coursework plus experience requirements and exam prep.',
+        test: 'Credential exam after required curriculum and eligibility requirements.',
+        prep: 'Build a portfolio of work-order examples, PM evidence, safety gates, inventory ownership, and make-ready quality before testing.'
+      },
+      'IFMA FMP': {
+        audience: 'Facilities Managers and RFMs building formal facilities-management knowledge.',
+        time: 'Self-paced or instructor-led; many learners plan several weeks across the four knowledge modules.',
+        test: 'Module-based assessments through IFMA.',
+        prep: 'Connect modules to current property work: budget, operations, projects, vendor scope, leadership routines, and asset planning.'
+      },
+      'IFMA CFM': {
+        audience: 'Experienced RFMs or senior facilities leaders.',
+        time: 'Plan substantial prep and experience review; timing depends on prior facilities breadth.',
+        test: 'Comprehensive credential exam based on facility management competencies.',
+        prep: 'Use portfolio examples from audits, CapEx, vendor programs, emergency response, sustainability, finance, and leadership outcomes.'
+      },
+      'EPA Lead RRP': {
+        audience: 'Employees or vendors doing covered renovation, repair, or painting in pre-1978 housing or child-occupied facilities.',
+        time: 'Initial renovator courses are commonly one full day; refreshers are shorter.',
+        test: 'Provider course completion and assessment; firm certification may also apply depending on work model.',
+        prep: 'Confirm asset age, scope, containment, cleaning verification, documentation, and vendor responsibilities before assigning work.'
+      },
+      'CAM / CAPS': {
+        audience: 'General Manager and regional operations pathways; useful for FMs moving into whole-property leadership.',
+        time: 'Plan multi-session coursework plus exam prep and experience requirements.',
+        test: 'Credential exam after required curriculum and eligibility requirements.',
+        prep: 'For FM-to-GM moves, pair CAM/CAPS study with P&L review, leasing exposure, resident experience metrics, staffing, and budget variance practice.'
+      },
+      'Incident Investigation / JHA': {
+        audience: 'Facilities Managers, Leads preparing for management, and RFMs.',
+        time: 'Plan 1 to 3 hours each plus field practice during walkthroughs or incident reviews.',
+        test: 'Internal verification audit: can identify hazards, controls, root causes, corrective actions, and documentation requirements.',
+        prep: 'Use recent near misses, PM tasks, vendor scopes, and recurring work orders as practice cases.'
+      },
+      'IICRC Floor or Carpet Care': {
+        audience: 'Porters, Leads, and Managers responsible for deep cleans, turns, floor care, or carpet quality.',
+        time: 'Course time varies by specialty; plan one or more days for formal IICRC classes.',
+        test: 'Provider exam for the selected specialty.',
+        prep: 'Pair prep with turn standards, chemical safety, equipment care, stain scenarios, and inspection criteria.'
+      },
+      'Root Cause / ISO 45001 Awareness': {
+        audience: 'RFMs and Facilities Managers responsible for trends, audits, and corrective action.',
+        time: 'Awareness can be covered in 1 to 3 hours; deeper root cause workshops may take a half day or more.',
+        test: 'Internal case review or workshop assessment; no universal exam required unless using a formal provider.',
+        prep: 'Practice with repeat failures, incident trends, PM misses, vendor misses, and audit findings. Document cause, control, owner, due date, and verification.'
+      }
+    };
+
+    const curriculumRoadmap = [
+      {
+        period: 'Before Day 1',
+        title: 'Pre-arrival readiness',
+        image: 'assets/career-map.png',
+        focus: 'Make the employee feel expected, equipped, and safe before they ever start field work.',
+        groups: [
+          { label: 'Administrative setup', items: ['Offer, HR paperwork, background items, schedule, reporting structure, and first-week calendar complete.', 'Badge, property access, uniforms, tools, PPE, locker or storage space, and communication channels ready.'] },
+          { label: 'Learning setup', items: ['LMS account created, onboarding plan assigned, required modules visible, and manager receives completion expectations.', 'Buddy or mentor identified with time set aside for Day 1 and Week 1 support.'] },
+          { label: 'Manager preparation', items: ['Welcome message sent, team introductions planned, known hazards reviewed, and role-specific first-week priorities selected.', 'For transfers or promotions, manager identifies prior experience to validate rather than repeat unnecessarily.'] }
+        ]
+      },
+      {
+        period: 'Day 1 and Week 1',
+        title: 'Orientation and safety foundation',
+        image: 'assets/risk-controlled.png',
+        focus: 'No one should work independently until they understand the site, emergency process, PPE, chemicals, and escalation expectations.',
+        groups: [
+          { label: 'Day 1 must-completes', items: ['Manager welcome, department tour, work areas, break rooms, restrooms, PPE storage, chemical storage, emergency exits, and restricted zones.', 'Emergency Action Plan review: evacuation routes, muster points, alarms, extinguisher locations, and site-specific hazard orientation.', 'Badge/access tested, LMS login confirmed, training plan reviewed, and Day 1 plus Week 1 schedule explained.'] },
+          { label: 'All-role training', items: ['Fire Safety/EAP, PPE selection/use/care, Harassment Prevention, Fair Housing baseline, incident reporting, and near-miss expectations.', 'HazCom/GHS before chemical exposure, including labels, SDS, pictograms, storage, and spill response.'] },
+          { label: 'Role-specific launch', items: ['Porters: Bloodborne Pathogens, cleaning chemical handling, waste/recycling routines, common-area route expectations.', 'Technicians: tools, shop standards, Entrata Facilities, make-ready basics, and safe escalation boundaries.', 'Managers: site walkthrough protocol, stop-work authority, contractor safety expectations, and team coaching cadence.'] }
+        ]
+      },
+      {
+        period: 'Weeks 2-4',
+        title: 'Core role training',
+        image: 'assets/facilities-tech-i.png',
+        focus: 'Convert orientation into safe repetition through shadowing, supervised practice, and clear documentation habits.',
+        groups: [
+          { label: 'All roles', items: ['Complete HazCom/GHS refresher, PPE module, incident reporting, near-miss training, and at least five shadow shifts.', 'Practice beginning-of-shift priorities, end-of-shift closeout, professional resident interactions, and manager check-ins.'] },
+          { label: 'Technician track', items: ['LOTO introduction, electrical safety awareness, fall protection fundamentals, ladder and portable tool safety, heat stress, confined-space awareness, and work-order documentation.', 'Inventory room basics: labeled bins, one item to one location, visible labels, accurate counts, and clean return habits.'] },
+          { label: 'Manager track', items: ['OSHA 30 begins, job hazard analysis introduced, site walkthrough protocol practiced, incident investigation introduced, and contractor pre-qualification started.', 'Facilities Manager begins coaching routines, quality checks, work-order metric review, and daily dispatch observation.'] }
+        ]
+      },
+      {
+        period: 'Month 2',
+        title: 'Applied learning and supervised independence',
+        image: 'assets/inventory-daily-weekly.png',
+        focus: 'The employee starts doing real work with check-ins, coaching, and evidence capture rather than only completing courses.',
+        groups: [
+          { label: 'Performance routines', items: ['Independent task performance with start/end-of-shift check-ins, 30-day review, emergency drill participation, PPE adequacy self-assessment, and LMS progress review.', 'Day 30 satisfaction survey completed and any missing equipment, access, or training support escalated.'] },
+          { label: 'Inventory practicum', items: ['Daily routine: return items to correct bins, verify labels, check critical items and PAR zones, update counts when items are used, and report shortages.', 'Weekly audit: count top 20 critical items, verify PAR levels, review reorder needs and lead times, check duplicate or excess inventory, and replace damaged labels.'] },
+          { label: 'Preventive maintenance practicum', items: ['Shadow annual PM tasks for refrigerators, dryer vents, bathroom exhaust fans, HVAC airflow or condenser units, and cooling towers where applicable.', 'Practice LOTO/PPE/documentation expectations before touching equipment that requires trained personnel.'] }
+        ]
+      },
+      {
+        period: 'Month 3',
+        title: 'Competency confirmation',
+        image: 'assets/roleplay-notes-sheet.png',
+        focus: 'By Day 90, required training, safety acknowledgments, and role evidence should be complete or formally remediated.',
+        groups: [
+          { label: 'Reviews and completion', items: ['60-day and 90-day reviews completed, mandatory LMS training complete, initial certifications documented, and safety program acknowledgment signed.', 'If mandatory training is incomplete by Day 90, manager notifies L&D/HR, creates remediation within five business days, and pauses Phase 3 progression unless approved.'] },
+          { label: 'Role evidence', items: ['Porter: route quality, chemical safety, BBP awareness, common-area readiness, and issue escalation.', 'Technician: work-order quality, safe task execution, PM support, inventory use, and escalation judgment.', 'Manager: team cadence, safety walkthroughs, vendor control, incident response, and metric ownership.'] },
+          { label: 'Transition', items: ['Employee moves into full independent performance with clear expectations for the next 90 days.', 'Manager shares Phase 3 plan for confidence building, certifications, cross-functional exposure, and career pathway discussion.'] }
+        ]
+      },
+      {
+        period: 'Days 91-180',
+        title: 'Integration and mastery',
+        image: 'assets/facilities-manager.png',
+        focus: 'Turn early performance into career direction, advanced credentials, and broader operational judgment.',
+        groups: [
+          { label: '120-day confidence conversation', items: ['Self-rate confidence by competency, discuss team integration, unresolved equipment/training needs, certification interest, and career goals.', 'Identify one stretch assignment tied to the next role, such as PM ownership, inventory audit lead, vendor walkthrough, or coaching practice.'] },
+          { label: 'Continued development', items: ['Technicians: EPA 608, CAMT, CPO where needed, advanced electrical safety, forklift or aerial lift, NFPA 25 awareness where applicable.', 'Managers: OSHA 30 completion, IFMA FMP track, root cause analysis, ISO 45001 awareness, contractor control, and leadership development.', 'Porters: IICRC floor/carpet care, advanced chemical safety, customer service, and Facilities Technician I shadowing.'] },
+          { label: '180-day evaluation', items: ['Formal evaluation confirms readiness, gaps, certification plan, and next six-month development priorities.', 'Career pathway conversation connects role evidence to promotion, lateral movement, or specialist development.'] }
+        ]
+      }
+    ];
+
+    const calendarHotspots = [
+      { id: 'prestart', month: 'Pre-start', label: 'Before Day 1', day: 'Prep', title: 'Pre-arrival readiness', image: 'assets/career-map.png', details: 'Access, tools, PPE, LMS assignments, schedule, buddy/mentor, and manager welcome are ready before the employee arrives.', evidence: ['Access tested', 'PPE and equipment ready', 'LMS plan assigned'] },
+      { id: 'day1', month: 'Month 1', label: 'Day 1', day: 'D1', title: 'Orientation and emergency basics', image: 'assets/risk-controlled.png', details: 'Manager welcome, department tour, team introduction, EAP review, emergency exits, muster points, PPE storage, chemical storage, and LMS login.', evidence: ['EAP reviewed', 'Site hazards explained', 'Day 1 schedule complete'] },
+      { id: 'week1', month: 'Month 1', label: 'Week 1', day: 'W1', title: 'Foundational safety and systems', image: 'assets/protected-classes-guide.png', details: 'New Hire Orientation, Fair Housing, Harassment Prevention, Fire/EAP, PPE, HazCom launch, Entrata Facilities, work areas, and route or shop standards.', evidence: ['Required new-hire modules assigned', 'Entrata access confirmed', 'PPE expectations verified'] },
+      { id: 'weeks2-4', month: 'Month 1', label: 'Weeks 2-4', day: 'W2-4', title: 'Core role training and shadowing', image: 'assets/facilities-tech-i.png', details: 'At least five shadow shifts, incident reporting, near-miss expectations, LOTO/electrical/fall-protection introductions, OSHA 30 starts for managers, and BBP for Porters.', evidence: ['Five shadow shifts', 'Near-miss process practiced', 'Role-specific safety gates started'] },
+      { id: 'day30', month: 'Month 2', label: 'Day 30', day: '30', title: 'First review and applied work', image: 'assets/inventory-daily-weekly.png', details: '30-day review, beginning/end-of-shift check-ins, PPE self-assessment, emergency drill participation, inventory/PAR routines, and PM shadowing.', evidence: ['30-day review complete', 'Inventory routine observed', 'PM task shadowed'] },
+      { id: 'day60', month: 'Month 2', label: 'Day 60', day: '60', title: 'Training completion target', image: 'assets/annual-pm-tasks.png', details: 'Mandatory initial training target, OSHA 10 target for Technician/Porter tracks, JHA progress for managers, and certification documentation review.', evidence: ['Mandatory training audit', 'OSHA 10 status checked', 'Certificate uploads reviewed'] },
+      { id: 'day90', month: 'Month 3', label: 'Day 90', day: '90', title: 'Competency confirmation', image: 'assets/roleplay-notes-sheet.png', details: '90-day review, safety program acknowledgment, initial certifications documented, LMS completion confirmed, and remediation created if anything is incomplete.', evidence: ['90-day review complete', 'Safety acknowledgment signed', 'Phase 3 plan shared'] },
+      { id: 'day120', month: 'Months 4-6', label: 'Day 120', day: '120', title: 'Confidence and career conversation', image: 'assets/conversation-framework.png', details: 'Self-rate confidence by competency, discuss team integration, unresolved training/equipment needs, certification interest, and stretch assignment options.', evidence: ['Confidence assessment', 'Stretch assignment selected', 'Certification interest documented'] },
+      { id: 'day180', month: 'Months 4-6', label: 'Day 180', day: '180', title: 'Mastery evaluation and next path', image: 'assets/career-map.png', details: 'Formal 180-day evaluation confirms readiness, gaps, certifications, role evidence, and next six-month career development priorities.', evidence: ['180-day evaluation complete', 'Next-path plan documented', 'Promotion or lateral evidence identified'] }
+    ];
+
+    const weeklyRoadmap = [
+      { period: 'Pre-week', title: 'Manager prep and access', image: 'assets/career-map.png', items: ['Schedule, buddy, LMS plan, PPE, access, tools, and welcome message are ready.', 'Manager identifies which prior training should be validated for transfers or promotions.'] },
+      { period: 'Week 1', title: 'Orientation and site safety', image: 'assets/risk-controlled.png', items: ['Complete new-hire gates, emergency basics, PPE, EAP, HazCom launch, Fair Housing, and Harassment Prevention where applicable.', 'Walk the property, shop, chemical areas, emergency routes, and restricted areas.'] },
+      { period: 'Weeks 2-4', title: 'Shadowing and core role reps', image: 'assets/facilities-tech-i.png', items: ['Complete at least five shadow shifts and begin supervised work-order, route, inventory, or leadership routines.', 'Document first coaching notes, near-miss practice, and role-specific safety gates.'] },
+      { period: 'Weeks 5-8', title: 'Inventory and PM application', image: 'assets/inventory-par-levels.png', items: ['Practice label/bin standards, PAR zones, daily returns, weekly audits, reorder timing, and duplicate inventory cleanup.', 'Shadow PM tasks and verify LOTO, PPE, documentation, and trained-personnel boundaries.'] },
+      { period: 'Weeks 9-12', title: 'Competency check and remediation', image: 'assets/roleplay-notes-sheet.png', items: ['Complete 60-day and 90-day reviews, LMS audit, certificate review, and safety program acknowledgment.', 'Create a remediation plan within five business days if required items are missing.'] },
+      { period: 'Weeks 13-18', title: 'Confidence and stretch assignment', image: 'assets/facilities-manager.png', items: ['Use a 120-day confidence conversation to choose one stretch assignment tied to the next role.', 'Stretch examples: inventory audit lead, PM ownership, vendor walkthrough, coaching practice, or budget review.'] },
+      { period: 'Weeks 19-26', title: 'Mastery evaluation and next path', image: 'assets/regional-facilities-manager.png', items: ['Complete the 180-day evaluation with readiness evidence, certification plan, and development priorities.', 'Connect proof of performance to promotion, lateral movement, or specialist growth.'] }
+    ];
+
+    const curriculumCatalog = [
+      { title: 'Required New-Hire Courses', items: ['New Hire Orientation for new employees', 'Fair Housing for new employees, then annually', 'Harassment Prevention for new hires, then annually', 'Fire Safety/EAP', 'PPE Selection, Use & Care', 'HazCom/GHS before exposure', 'Incident Reporting and Near-Miss'] },
+      { title: 'Customer Service for Facilities Teams', items: ['Resident-first mindset', 'Clear work-order communication', 'Professional in-home service habits', 'Service recovery after delays, callbacks, or resident frustration', 'Close-the-loop documentation and follow-up'] },
+      { title: 'Facilities Systems Courses', items: ['Entrata Facilities', 'Workshop organization', 'Inventory label/bin management', 'Daily and weekly inventory routines', 'PAR level management', 'Annual preventive maintenance routines', 'Scion Intelligence for Facilities'] },
+      { title: 'Role-Specific Safety Courses', items: ['Bloodborne Pathogens for Porters', 'LOTO before equipment servicing', 'Electrical safety before electrical task exposure', 'Fall protection before elevated work', 'Heat stress', 'Ladder and portable tool safety', 'Confined-space awareness'] },
+      { title: 'Leadership and Operations Courses', items: ['Site walkthrough protocol', 'Job hazard analysis oversight', 'Incident investigation', 'Contractor pre-qualification', 'Coupa procurement basics', 'Lattice 101 for Managers', 'SMART goals and coaching routines'] },
+      { title: 'Recommended Certifications', items: ['OSHA 10 for Technician/Porter tracks', 'OSHA 30 for Facilities Managers and RFMs', 'EPA Section 608 where refrigerant work applies', 'CPO where pools/spas apply', 'CAMT', 'IFMA FMP/CFM', 'First Aid/CPR/AED', 'IICRC floor or carpet care'] },
+      { title: 'Verification Audits', items: ['Day 1 EAP and site hazard verification', 'Five shadow-shift completion check', '30-day review', '60-day training audit', '90-day competency confirmation', '120-day confidence assessment', '180-day evaluation', 'Certificate upload within five business days'] }
+    ];
+
+    const cadenceExpectations = [
+      { cadence: 'Daily', items: ['Complete assigned routes or work orders with clear notes', 'Use required PPE and stop work when unsafe', 'Return parts to correct bins and update counts', 'Escalate low-stock, safety, resident-impact, or equipment issues', 'Close shift with manager or lead priorities updated'] },
+      { cadence: 'Weekly', items: ['Count top 20 critical inventory items', 'Verify PAR levels, labels, and duplicate inventory', 'Review work-order aging, callbacks, make-ready status, and PM progress', 'Hold safety huddle or near-miss review', 'Complete one coaching or shadowing touchpoint'] },
+      { cadence: 'Monthly', items: ['Review PM completion and overdue tasks', 'Audit certificate/training completion and upcoming expirations', 'Review inventory variance, reorder trends, and emergency purchases', 'Inspect shop, PPE, chemical storage, and high-risk work areas', 'Review budget, vendor spend, CapEx risks, and resident-impact trends'] }
+    ];
+
+    const budgetingCourses = [
+      { title: 'Property Budgeting Fundamentals', items: ['Read the annual budget by account line', 'Connect work orders, turns, inventory, and vendor choices to controllable expenses', 'Know where facilities decisions affect NOI'] },
+      { title: 'P&L Management for Operators', items: ['Understand revenue, payroll, repairs and maintenance, utilities, contracts, CapEx, and variance notes', 'Practice explaining monthly variance without blaming the spreadsheet'] },
+      { title: 'CapEx vs. OpEx Decision-Making', items: ['Separate emergency repair, routine maintenance, asset preservation, and capital replacement', 'Build a basic business case for repair versus replace'] },
+      { title: 'Vendor Bid and Scope Review', items: ['Compare scope, exclusions, warranty, insurance, safety expectations, and schedule impact', 'Learn when the cheapest bid creates operating risk'] },
+      { title: 'Turn Cost and Inventory Forecasting', items: ['Forecast turn materials, labor pressure, appliance risk, and make-ready bottlenecks', 'Use PAR levels and lead times to avoid emergency purchasing'] },
+      { title: 'Budget Conversation Practice', items: ['Practice manager-ready explanations for budget variance, PM misses, CapEx needs, and resident-impact tradeoffs', 'Translate facilities conditions into GM-level operating decisions'] }
+    ];
+
+    const mandatoryTrainingGates = [
+      { name: 'New Hire Orientation', timing: 'New hires', audience: 'All new employees', details: 'Required for every new employee before full independent work. Transfers or promotions should validate what has already been completed.' },
+      { name: 'Fair Housing', timing: 'New hire / annual', audience: 'All housing roles', details: 'Required for new employees. After that, Fair Housing becomes an annual requirement for continuing employees.' },
+      { name: 'Harassment Prevention', timing: 'New hire / annual', audience: 'All employees', details: 'Required for new hires. After that, Harassment Prevention becomes an annual requirement for continuing employees.' },
+      { name: 'Fire Safety & EAP', timing: 'Day 1', audience: 'All roles', details: 'Covers evacuation routes, muster points, alarms, extinguisher locations, emergency contacts, and site-specific response expectations.' },
+      { name: 'HazCom / GHS', timing: 'Before exposure', audience: 'All roles using or exposed to chemicals', details: 'Employee must understand labels, SDS access, pictograms, storage, PPE, and spill response before chemical exposure.' },
+      { name: 'PPE Selection', timing: 'Day 1 / Week 1', audience: 'All field roles', details: 'Covers what PPE is required, where it is stored, how to inspect it, and how to report missing or damaged PPE.' },
+      { name: 'Bloodborne Pathogens', timing: 'Upon hire', audience: 'Porter track; recommended for responders', details: 'Required for Porters because cleanup routes can involve potentially infectious material. Recommended awareness for field responders.' },
+      { name: 'LOTO', timing: 'Before task', audience: 'Technicians, Leads, Managers', details: 'Required before servicing or maintaining equipment where hazardous energy must be controlled.' },
+      { name: 'Electrical Safety', timing: 'Before task', audience: 'Technicians and field leaders', details: 'Required before electrical task exposure. Clarifies qualified versus unqualified limits and escalation points.' },
+      { name: 'Fall Protection', timing: 'Before elevated work', audience: 'Technicians and field leaders', details: 'Required before elevated work, roof access, lift operation, or assignments with fall hazards.' },
+      { name: 'OSHA 10', timing: 'Within 60 days', audience: 'Technician and Porter tracks', details: 'Foundational hazard-awareness training target for field employees.' },
+      { name: 'OSHA 30', timing: 'Within 90 days', audience: 'Facilities Managers; expected for RFMs', details: 'Supervisor-level safety training gate for Facilities Managers and regional facilities leadership.' },
+      { name: 'JHA Oversight', timing: 'Within 60 days', audience: 'Facilities Managers', details: 'Manager must be able to review task hazards, controls, PPE, stop-work points, and verification steps.' },
+      { name: 'Incident Investigation', timing: 'Within 45 days', audience: 'Facilities Managers', details: 'Manager must be able to capture facts, identify root causes, define corrective actions, and document follow-up.' },
+      { name: 'Contractor Pre-Qualification', timing: 'Within 60 days', audience: 'Facilities Managers', details: 'Manager must understand vendor safety screening, scope alignment, insurance/compliance review, and site rules.' },
+      { name: 'Safety Program Acknowledgment', timing: 'By Day 90', audience: 'All roles', details: 'Confirms the employee understands and accepts the safety program expectations before Phase 3 progression.' }
+    ];
+
+    const roleCurriculumDetails = [
+      {
+        role: 'Porter',
+        purpose: 'Build a safe, dependable common-area and curb-appeal operator who can spot risk and grow into maintenance.',
+        blocks: [
+          { label: 'Core onboarding', items: ['New Hire Orientation', 'Fair Housing and harassment prevention', 'Intro to Entrata Facilities', 'Route expectations for grounds, trash, restrooms, amenity areas, and common spaces'] },
+          { label: 'Safety gates', items: ['HazCom/GHS before chemical use', 'Bloodborne Pathogens upon hire', 'PPE and Fire/EAP on Day 1', 'First Aid/CPR/AED recommended'] },
+          { label: 'Hands-on evidence', items: ['Completes routes without repeated follow-up', 'Labels and stores chemicals correctly', 'Escalates maintenance issues with accurate notes', 'Keeps high-traffic areas inspection-ready'] },
+          { label: 'Growth moves', items: ['Shadow Technician I work orders', 'Learn basic tools and make-ready support', 'Practice inventory counts and PAR checks', 'Consider IICRC floor or carpet care'] }
+        ]
+      },
+      {
+        role: 'Facilities Technician I',
+        purpose: 'Create a safe, documented, resident-focused technician who can complete routine work and know when to escalate.',
+        blocks: [
+          { label: 'Core onboarding', items: ['Entrata Facilities workflow', 'Make-ready basics', 'Workshop organization', 'Inventory label/bin management', 'Resident communication and service recovery'] },
+          { label: 'Safety gates', items: ['OSHA 10 within 60 days', 'LOTO before equipment servicing', 'Electrical safety before electrical task exposure', 'Fall protection before elevated work', 'HazCom, PPE, Fire/EAP, incident reporting'] },
+          { label: 'Hands-on evidence', items: ['Clear work-order notes and photos', 'Low callback routine repairs', 'Safe use of ladders, tools, and PPE', 'Accurate inventory use and count updates'] },
+          { label: 'Growth moves', items: ['Begin EPA 608 if HVAC/refrigerant work is expected', 'Start CAMT path', 'Shadow annual PM tasks', 'Build troubleshooting notes for recurring issues'] }
+        ]
+      },
+      {
+        role: 'Facilities Technician II',
+        purpose: 'Move from task completion into diagnosis, mentoring, PM ownership, and higher-risk work with the right gates complete.',
+        blocks: [
+          { label: 'Technical depth', items: ['Advanced appliance, plumbing, HVAC, electrical, access-control, and moisture troubleshooting', 'Root cause habits before replacing parts', 'Turn and emergency response support'] },
+          { label: 'Safety and credentials', items: ['EPA 608 Universal where HVAC work applies', 'CPO where pools/spas apply', 'LOTO authorized training', 'Electrical Safety/NFPA 70E awareness', 'Fall protection or aerial lift where needed'] },
+          { label: 'Hands-on evidence', items: ['Diagnoses recurring issues', 'Mentors Technician I teammates', 'Leads PM task blocks safely', 'Protects resident experience during urgent calls'] },
+          { label: 'Growth moves', items: ['Own weekly inventory audit', 'Lead one PM category through completion', 'Coach a newer technician on documentation', 'Prepare for Facilities Lead daily dispatch exposure'] }
+        ]
+      },
+      {
+        role: 'Facilities Lead',
+        purpose: 'Turn strong technician habits into day-to-day team coordination, quality control, and coaching.',
+        blocks: [
+          { label: 'Leadership practice', items: ['Daily dispatch and priority setting', 'Work-order aging review', 'Make-ready and PM quality checks', 'Vendor/parts follow-up'] },
+          { label: 'Safety leadership', items: ['Incident reporting and near-miss response', 'JHA participation', 'Stop-work authority', 'First Aid/CPR/AED recommended', 'OSHA 30 recommended'] },
+          { label: 'Hands-on evidence', items: ['Runs priority lists without losing resident service', 'Corrects shop, tool, PPE, and inventory habits', 'Escalates people or compliance issues appropriately'] },
+          { label: 'Growth moves', items: ['Attend Facilities Manager budget or vendor meetings', 'Practice coaching conversations', 'Own one inventory room standard audit', 'Document readiness for FM succession'] }
+        ]
+      },
+      {
+        role: 'Facilities Manager',
+        purpose: 'Own the property facilities program, team performance, safety compliance, vendor control, asset condition, and resident impact.',
+        blocks: [
+          { label: 'Manager gates', items: ['OSHA 30 within 90 days', 'JHA oversight within 60 days', 'Incident investigation within 45 days', 'Contractor pre-qualification within 60 days', 'Safety acknowledgment by Day 90'] },
+          { label: 'Operating systems', items: ['Work-order aging and callback review', 'PM schedule execution', 'Inventory/PAR accountability', 'Coupa procurement and vendor scopes', 'Budget and CapEx input'] },
+          { label: 'People leadership', items: ['Daily team cadence', 'One-on-ones and coaching', 'Quality inspection feedback', 'Hiring/interviewing exposure', 'Performance documentation'] },
+          { label: 'Growth moves', items: ['IFMA FMP or CAMT leadership track', 'Root cause analysis', 'Regional audit participation', 'Cross-functional GM partnership on resident experience and financial outcomes'] }
+        ]
+      },
+      {
+        role: 'General Manager',
+        purpose: 'Lead whole-property performance while understanding facilities risk well enough to prioritize asset decisions and resident-impact tradeoffs.',
+        blocks: [
+          { label: 'Operations leadership', items: ['P&L management', 'Budget variance storytelling', 'University and stakeholder partnership', 'Staffing, hiring, retention, and peak-turn leadership'] },
+          { label: 'Facilities literacy', items: ['Read work-order, PM, make-ready, CapEx, vendor, and resident-impact trends', 'Partner with FM and RFM before issues become reputation or financial risk'] },
+          { label: 'Resident conversation coaching', items: ['Selling With Confidence framework: Ask, Discover, Present, Document', 'Protected classes and equal-option language', 'Risky-language translation practice', 'Roleplay notes and coaching plans'] },
+          { label: 'Growth moves', items: ['CAM or CAPS recommended', 'First Aid/CPR/AED recommended', 'Regional facilities path requires demonstrated facilities depth, CapEx fluency, and safety partnership'] }
+        ]
+      },
+      {
+        role: 'Regional Facilities Manager',
+        purpose: 'Provide regional facilities leadership above the property GM level through standards, audits, coaching, capital planning, and risk reduction.',
+        blocks: [
+          { label: 'Regional accountability', items: ['Portfolio standards and audit calibration', 'Training completion oversight', 'Safety compliance consistency', 'FM coaching without removing property ownership'] },
+          { label: 'Portfolio systems', items: ['CapEx planning', 'Vendor scorecards', 'Inspection trend review', 'Incident trend review', 'Emergency response playbooks'] },
+          { label: 'Advanced development', items: ['IFMA FMP or CFM', 'OSHA 30', 'Root cause analysis', 'ISO 45001 awareness', 'First Aid/CPR/AED recommended'] },
+          { label: 'Evidence of readiness', items: ['Translates facility risk for operations and ownership', 'Builds scalable standards', 'Improves PM, safety, work-order, and vendor metrics across multiple communities'] }
+        ]
+      }
+    ];
+
+    const practiceModules = [
+      {
+        title: 'Inventory Label and Bin Management',
+        summary: 'The inventory room should make the right item, quantity, and location obvious every time.',
+        aids: [
+          { title: 'Inventory Label & Bin Management', image: 'assets/inventory-label-bin.png' }
+        ],
+        groups: [
+          { label: 'Every bin includes', items: ['Item number', 'Item description', 'PAR level', 'Minimum quantity', 'Maximum quantity', 'Storage location', 'Barcode or QR code where used'] },
+          { label: 'Golden rules', items: ['Everything labeled', 'Everything visible', 'Everything returned', 'Everything counted', 'Everything organized', 'Everything accountable'] },
+          { label: 'Avoid', items: ['Multiple locations for the same item', 'Duplicate bins', 'Overflow locations that hide inventory', 'Unlabeled or expired items'] }
+        ]
+      },
+      {
+        title: 'PAR Level Management',
+        summary: 'PAR levels keep inventory in the green zone: enough to support operations without waste.',
+        aids: [
+          { title: 'Understanding PAR Levels', image: 'assets/inventory-par-levels.png' }
+        ],
+        groups: [
+          { label: 'Zones', items: ['Red: critical shortage and immediate reorder', 'Yellow: below PAR, monitor and plan reorder', 'Green: at PAR, continue monitoring'] },
+          { label: 'Formula', items: ['Average monthly usage + lead time demand + safety stock = PAR level', 'Example: LED bulbs with 25 monthly usage, 15-day lead time, and safety stock round to a PAR near 50'] },
+          { label: 'Categories', items: ['Lighting', 'Plumbing', 'Hardware', 'HVAC', 'Cleaning', 'Turn materials'] }
+        ]
+      },
+      {
+        title: 'Daily and Weekly Inventory Routines',
+        summary: 'Consistent routines reduce costs, prevent delays, and support better resident experiences.',
+        aids: [
+          { title: 'Daily & Weekly Inventory Management', image: 'assets/inventory-daily-weekly.png' }
+        ],
+        groups: [
+          { label: 'Daily', items: ['Return items to correct bins', 'Verify labels are visible and current', 'Check critical inventory and PAR zones', 'Identify low-stock items', 'Update counts as items are used', 'Report shortages or issues'] },
+          { label: 'Weekly', items: ['Count top 20 critical items', 'Verify PAR levels', 'Review reorder needs and lead times', 'Check duplicate or excess inventory', 'Verify organization and cleanliness', 'Replace missing or damaged labels'] },
+          { label: 'Supervisor expectations', items: ['Labels are current', 'PAR levels reviewed regularly', 'Inventory rooms organized', 'Counts accurate', 'Reorder before shortages'] }
+        ]
+      },
+      {
+        title: 'Annual Preventive Maintenance Practicum',
+        summary: 'Maintenance prevents incidents. Annual PM work protects residents, equipment life, compliance, and cost control.',
+        aids: [
+          { title: 'Annual Preventative Maintenance Tasks', image: 'assets/annual-pm-tasks.png' },
+          { title: 'Maintenance Prevents Incidents', image: 'assets/maintenance-prevents-incidents.png' }
+        ],
+        groups: [
+          { label: 'Core equipment', items: ['HVAC and condenser units', 'Dryers and dryer vents', 'Refrigerators', 'Bathroom exhaust fans', 'Cooling towers where applicable'] },
+          { label: 'Example tasks', items: ['Clean coils, vents, fan covers, drain lines, and housings', 'Inspect gaskets, dampers, ductwork, refrigerant levels, electrical connections, and airflow', 'Check leaks, mold, noise, clearances, and safe operation'] },
+          { label: 'Rules', items: ['Follow LOTO', 'Use proper PPE', 'Document all work', 'Report issues immediately', 'Trained personnel only for regulated or high-risk tasks'] }
+        ]
+      },
+      {
+        title: 'Resident Conversation and Compliance Coaching',
+        summary: 'Facilities and operations leaders protect service quality by coaching clear, consistent, compliant language.',
+        aids: [
+          { title: 'The Leasing Balancing Act', image: 'assets/leasing-balancing-act.png' },
+          { title: 'Protected Classes Quick Guide', image: 'assets/protected-classes-guide.png' },
+          { title: 'Risky Language Translation Exercise', image: 'assets/risky-language-exercise.png' },
+          { title: 'Conversation Framework', image: 'assets/conversation-framework.png' },
+          { title: 'Roleplay Notes Sheet', image: 'assets/roleplay-notes-sheet.png' }
+        ],
+        groups: [
+          { label: 'Framework', items: ['Ask open-ended questions', 'Discover needs and preferences', 'Present appropriate options', 'Document facts and follow-up'] },
+          { label: 'Fair housing lens', items: ['Protected classes include race, color, religion, sex, national origin, disability, and familial status', 'State and local laws may add protections; apply the higher standard'] },
+          { label: 'Manager practice', items: ['Would every prospect hear the same answer?', 'Focus on features, not people', 'Use roleplay notes: scenario, risk moments, strong language, redirection, and coaching opportunity'] }
+        ]
+      },
+      {
+        title: 'Customer Service for Facilities Teams',
+        summary: 'Facilities service is resident experience work: communicate clearly, protect the home, and close the loop.',
+        aids: [],
+        groups: [
+          { label: 'Resident-first behaviors', items: ['Acknowledge the request quickly', 'Treat the home and common areas with care', 'Use calm, professional language', 'Avoid blame or defensive explanations'] },
+          { label: 'Communication standard', items: ['Explain next steps in plain language', 'Document delays, parts, access, and follow-up', 'Escalate resident-impacting issues early', 'Close the loop after completion'] },
+          { label: 'Service recovery', items: ['Listen for the actual frustration', 'Own the handoff when another team is needed', 'Follow up on repeat issues or callbacks', 'Use service notes that help the next teammate'] }
+        ]
+      }
+    ];
+
+    const inventoryPmHandouts = [
+      { title: 'Inventory Label & Bin Management', image: 'assets/inventory-label-bin.png', category: 'Inventory' },
+      { title: 'Understanding PAR Levels', image: 'assets/inventory-par-levels.png', category: 'Inventory' },
+      { title: 'Daily & Weekly Inventory Management', image: 'assets/inventory-daily-weekly.png', category: 'Inventory' },
+      { title: 'Annual Preventative Maintenance Tasks', image: 'assets/annual-pm-tasks.png', category: 'Preventive Maintenance' },
+      { title: 'Maintenance Prevents Incidents', image: 'assets/maintenance-prevents-incidents.png', category: 'Preventive Maintenance' }
+    ];
+
+    const customerServiceModules = [
+      {
+        title: 'Resident-first mindset',
+        focus: 'Treat every work order, hallway interaction, and follow-up as part of the resident experience.',
+        items: ['Acknowledge the concern quickly', 'Use respectful language and a calm tone', 'Protect privacy inside apartments', 'Leave the work area clean and resident-ready']
+      },
+      {
+        title: 'Clear communication',
+        focus: 'Set expectations before, during, and after facilities work.',
+        items: ['Explain what will happen next in plain language', 'Give realistic timing', 'Document access, parts, delays, and next steps', 'Close the loop when the issue is complete']
+      },
+      {
+        title: 'Service recovery',
+        focus: 'When an issue is frustrating, the team should reduce friction instead of adding to it.',
+        items: ['Listen without interrupting', 'Own the handoff even when another team must help', 'Escalate resident-impacting issues early', 'Follow up after repeat or unresolved concerns']
+      },
+      {
+        title: 'Professional field habits',
+        focus: 'Facilities service quality is visible in small details.',
+        items: ['Knock, announce, and respect the resident space', 'Use PPE and floor protection when needed', 'Avoid blame or defensive explanations', 'Use notes that another teammate can understand']
+      }
+    ];
+
+    const raciAccountability = [
+      { owner: 'Facilities Manager', lane: 'Property owner', focus: 'Daily execution', cadence: 'Daily/weekly coaching', items: ['Own property onboarding execution and role readiness evidence.', 'Coach work-order quality, PM completion, inventory standards, and vendor coordination.', 'Complete Day 30, Day 60, and Day 90 check-ins before issues drift.'] },
+      { owner: 'Regional Facilities Manager', lane: 'Regional standard', focus: 'Consistency and escalation', cadence: 'Weekly/monthly review', items: ['Calibrate standards across communities and coach Facilities Managers.', 'Review safety compliance, training execution, audit results, and escalations above the property level.', 'Turn incident, PM, and inventory trends into regional corrective action.'] },
+      { owner: 'General Manager', lane: 'Property business', focus: 'Budget and resident impact', cadence: 'Weekly operating rhythm', items: ['Own whole-property performance and partner with the FM/RFM on staffing and budget decisions.', 'Balance resident impact, risk, reputation, and peak-turn priorities.', 'Support facilities literacy for onsite leaders moving toward GM readiness.'] },
+      { owner: 'Learning & Development', lane: 'Curriculum owner', focus: 'Learning system', cadence: 'Weekly LMS review', items: ['Maintain curriculum, LMS structure, required modules, and reminders.', 'Provide completion reporting and update training content when standards change.', 'Help managers spot missing assignments before Day 60.'] },
+      { owner: 'Human Resources', lane: 'Compliance support', focus: 'Documentation and escalation', cadence: 'Milestone review', items: ['Support onboarding compliance, records, and employee relations documentation.', 'Partner on escalation when mandatory milestones are missed.', 'Help managers address retention risks during the onboarding window.'] },
+      { owner: 'Facilities Director / SVP', lane: 'Program governance', focus: 'Enterprise alignment', cadence: 'Monthly/quarterly trend review', items: ['Set program governance and approve exceptions.', 'Review regional trends and business outcomes.', 'Align facilities development with asset value, safety, and leadership pipeline needs.'] }
+    ];
+
+    const raciRows = [
+      { activity: 'Assign role onboarding plan', fm: 'R', rfm: 'C', gm: 'A', ld: 'R', hr: 'C', exec: 'I' },
+      { activity: 'Complete Day 1 safety and site orientation', fm: 'A', rfm: 'I', gm: 'C', ld: 'C', hr: 'I', exec: 'I' },
+      { activity: 'Verify mandatory training completion', fm: 'R', rfm: 'A', gm: 'C', ld: 'R', hr: 'C', exec: 'I' },
+      { activity: 'Coach work quality and resident service habits', fm: 'A', rfm: 'C', gm: 'C', ld: 'I', hr: 'I', exec: 'I' },
+      { activity: 'Review inventory and PM evidence', fm: 'R', rfm: 'A', gm: 'C', ld: 'I', hr: 'I', exec: 'I' },
+      { activity: 'Escalate missed gates or safety risks', fm: 'R', rfm: 'A', gm: 'C', ld: 'C', hr: 'R', exec: 'I' },
+      { activity: 'Approve exceptions or regional program changes', fm: 'C', rfm: 'R', gm: 'C', ld: 'C', hr: 'C', exec: 'A' }
+    ];
+
+    const programKpis = [
+      { value: '100%', label: 'mandatory training complete by Day 60 where assigned', owner: 'FM, RFM, L&D', detail: 'Use weekly LMS pulls to find incomplete modules early. Escalate blocked access, missing assignments, or overdue safety gates before Day 60.' },
+      { value: '0', label: 'recordable incidents targeted in first 90 days', owner: 'FM and RFM', detail: 'Review near misses, PPE misses, unsafe assignments, and first-90-day incident patterns. The goal is prevention, not quiet reporting.' },
+      { value: '4.0+', label: 'new hire and manager satisfaction target', owner: 'FM, HR, L&D', detail: 'Compare survey feedback with check-in notes. Fix unclear expectations, missing tools, training gaps, or weak buddy support quickly.' },
+      { value: 'Below 10%', label: 'voluntary turnover target during onboarding window', owner: 'GM, FM, HR', detail: 'Watch early exits, attendance concerns, schedule mismatches, unclear supervision, and equipment frustration. Tie retention risks to manager actions.' },
+      { value: '5 days', label: 'certificate upload window after completion', owner: 'Employee, FM, L&D', detail: 'Certificates should be uploaded within five business days so supervisors can verify active credentials before assigning regulated work.' }
+    ];
+
+    const sources = [
+      {
+        title: 'Provided course catalogs',
+        href: '#curriculum',
+        text: 'Facilities Technician, Porter, Facilities Manager, GM, AGM, CXM, and ETM onboarding catalogs supplied by the user.'
+      },
+      {
+        title: 'Onboarding program guide',
+        href: '#curriculum',
+        text: 'Scion Facilities Team Onboarding Program narrative guide, slide deck, and RACI workbook supplied by the user.'
+      },
+      {
+        title: 'Inventory and PM handouts',
+        href: '#curriculum',
+        text: 'Inventory label/bin, PAR level, daily/weekly inventory, annual PM, and maintenance-prevents-incidents handouts supplied by the user.'
+      },
+      {
+        title: 'Customer Service for Facilities Teams',
+        href: 'assets/customer-service-for-facilities-teams.pdf',
+        text: 'Customer service curriculum reference PDF supplied by the user and packaged with the app.'
+      },
+      {
+        title: 'Selling With Confidence handouts',
+        href: '#curriculum',
+        text: 'Ask-Discover-Present-Document, protected classes, risky-language translation, and roleplay coaching handouts supplied by the user.'
+      },
+      {
+        title: 'Career and role graphics',
+        href: '#visual-profiles-title',
+        text: 'Career Map, role profile, readiness pillar, and Director of Facilities graphics supplied by the user and packaged in outputs/assets.'
+      },
+      {
+        title: 'EPA Section 608',
+        href: 'https://www.epa.gov/section608/section-608-technician-certification',
+        text: 'Federal refrigerant technician certification requirement and certification types.'
+      },
+      {
+        title: 'OSHA Outreach',
+        href: 'https://www.osha.gov/training/outreach',
+        text: 'OSHA 10-hour and 30-hour Outreach cards and OSHA note that outreach cards are not certifications.'
+      },
+      {
+        title: 'OSHA HazCom',
+        href: 'https://www.osha.gov/hazcom',
+        text: 'Hazard Communication requirements for labels, SDS, chemical hazards, and worker information.'
+      },
+      {
+        title: 'OSHA Bloodborne Pathogens',
+        href: 'https://www.osha.gov/bloodborne-pathogens',
+        text: 'Bloodborne pathogens topic page for exposure-control awareness and related OSHA requirements.'
+      },
+      {
+        title: 'OSHA LOTO',
+        href: 'https://www.osha.gov/control-hazardous-energy',
+        text: 'Control of hazardous energy topic page for lockout/tagout program planning.'
+      },
+      {
+        title: 'OSHA Fall Protection',
+        href: 'https://www.osha.gov/fall-protection',
+        text: 'Fall protection topic page for elevated-work hazard planning.'
+      },
+      {
+        title: 'OSHA Medical and First Aid',
+        href: 'https://www.osha.gov/medical-first-aid',
+        text: 'Medical and first-aid topic page used for recommended incident-response planning.'
+      },
+      {
+        title: 'Red Cross CPR/First Aid',
+        href: 'https://www.redcross.org/take-a-class/cpr',
+        text: 'CPR, AED, and first-aid training reference for recommended response credentials.'
+      },
+      {
+        title: 'PHTA CPO',
+        href: 'https://www.phta.org/main-navigation-tree/education-certification/certification/certified-pool-spa-operator-cpo/',
+        text: 'Certified Pool & Spa Operator program reference for pool/spa operations.'
+      },
+      {
+        title: 'NAAEI credentials',
+        href: 'https://www.naahq.org/sites/default/files/naa-documents/education/candidate_handbook_013019.pdf',
+        text: 'CAM, CAMT, CAPS credential overview and experience requirement table.'
+      },
+      {
+        title: 'NAAEI CAMT',
+        href: 'https://www.naahq.org/sites/default/files/2024-07/CAMT%20Candidate%20Handbook-%20July24%20Rev12.pdf',
+        text: 'Apartment maintenance credential candidate handbook.'
+      },
+      {
+        title: 'IFMA FMP',
+        href: 'https://www.ifma.org/credentials/facility-management-professional-fmp/',
+        text: 'Facilities management professional credential and four module areas.'
+      },
+      {
+        title: 'IFMA CFM',
+        href: 'https://www.ifma.org/credentials/certified-facility-manager-cfm/',
+        text: 'Advanced facilities credential reference for experienced facilities leaders.'
+      },
+      {
+        title: 'HUD Fair Housing',
+        href: 'https://www.hud.gov/helping-americans/fair-housing-act-overview',
+        text: 'Fair Housing Act protected classes and housing discrimination overview.'
+      }
+    ];
+
+    let selectedRoleId = 'tech1';
+    let activeTab = 'overview';
+    let moveFilter = 'all';
+    let activeCertName = 'EPA Section 608';
+    let roadmapView = 'timeline';
+    let selectedCalendarHotspot = 'day1';
+    let deepDiveView = 'catalog';
+    let activePracticeIndex = 0;
+    let activeAccountabilityIndex = 0;
+    let activeKpiIndex = 0;
+    let activeEmphasisKey = 'Systems';
+
+    const roleMap = document.getElementById('roleMap');
+    const roleDetail = document.getElementById('roleDetail');
+    const currentRoleSelect = document.getElementById('currentRole');
+    const targetRoleSelect = document.getElementById('targetRole');
+    const pathSteps = document.getElementById('pathSteps');
+    const gapPanel = document.getElementById('gapPanel');
+    const certGrid = document.getElementById('certGrid');
+    const curriculumMatrix = document.getElementById('curriculumMatrix');
+    const roleVisualGrid = document.getElementById('roleVisualGrid');
+    const readinessChart = document.getElementById('readinessChart');
+    const chartCaption = document.getElementById('chartCaption');
+    const emphasisSummary = document.getElementById('emphasisSummary');
+    const emphasisDetail = document.getElementById('emphasisDetail');
+    const emphasisHotspots = document.getElementById('emphasisHotspots');
+    const roleComparisonTable = document.getElementById('roleComparisonTable');
+    const sourceGrid = document.getElementById('sourceGrid');
+    const resetStatus = document.getElementById('resetStatus');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    function getRole(id) {
+      return roles.find(role => role.id === id);
+    }
+
+    function storageGet(key) {
+      try {
+        return window.localStorage.getItem(key);
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function storageSet(key, value) {
+      try {
+        window.localStorage.setItem(key, value);
+      } catch (error) {
+        return false;
+      }
+      return true;
+    }
+
+    function storageRemove(key) {
+      try {
+        window.localStorage.removeItem(key);
+      } catch (error) {
+        return false;
+      }
+      return true;
+    }
+
+    function orderedRoles() {
+      return [...roles].sort((a, b) => a.level - b.level || a.title.localeCompare(b.title));
+    }
+
+    function moveLabel(type) {
+      return type === 'promotion' ? 'Promotion' : 'Lateral';
+    }
+
+    function renderSelects() {
+      const options = orderedRoles().map(role => `<option value="${role.id}">${role.title}</option>`).join('');
+      currentRoleSelect.innerHTML = options;
+      targetRoleSelect.innerHTML = options;
+      currentRoleSelect.value = 'porter';
+      targetRoleSelect.value = 'fm';
+    }
+
+    function renderRoleMap() {
+      roleMap.innerHTML = orderedRoles().map(role => `
+        <button class="role-node" type="button" data-role-id="${role.id}" aria-selected="${role.id === selectedRoleId}">
+          <span class="node-top">
+            <span class="node-icon">${icons[role.icon]}</span>
+            <span>Level ${role.level}</span>
+          </span>
+          <strong class="node-title">${role.title}</strong>
+          <span class="node-meta"><span class="node-dot"></span>${role.track}</span>
+        </button>
+      `).join('');
+
+      roleMap.querySelectorAll('.role-node').forEach(button => {
+        button.addEventListener('click', () => {
+          selectedRoleId = button.dataset.roleId;
+          activeTab = 'overview';
+          renderRoleMap();
+          renderRoleDetail();
+          renderAnalytics();
+          renderRoleVisualGrid();
+        });
+      });
+    }
+
+    function renderRoleDetail() {
+      const role = getRole(selectedRoleId);
+      const visual = roleVisuals[role.id];
+      const relatedMoves = moves.filter(move => {
+        const isRelated = move.from === role.id || move.to === role.id;
+        const filterMatch = moveFilter === 'all' || move.type === moveFilter;
+        return isRelated && filterMatch;
+      });
+
+      const progress = getProgress(role);
+      roleDetail.innerHTML = `
+        <div class="role-band">
+          <span>${role.band}</span>
+          <span>${role.track}</span>
+        </div>
+        <h2>${role.title}</h2>
+        <p class="role-summary">${role.summary}</p>
+        ${visual ? `<div class="role-media"><img src="${visual.image}" alt="${role.title} visual profile graphic."></div>` : ''}
+        <div class="tabs" role="tablist" aria-label="Role detail sections">
+          ${['overview', 'readiness', 'certs', 'moves'].map(tab => `
+            <button class="tab-btn" type="button" role="tab" data-tab="${tab}" aria-selected="${activeTab === tab}">
+              ${tab === 'certs' ? 'Certs' : tab.charAt(0).toUpperCase() + tab.slice(1)}
+            </button>
+          `).join('')}
+        </div>
+        <div class="tab-panel ${activeTab === 'overview' ? 'active' : ''}" id="overview-panel">
+          <ul class="detail-list">
+            ${role.qualifications.map((item, index) => `<li class="${index === 1 ? 'amber' : ''}">${item}</li>`).join('')}
+          </ul>
+          <p class="small-note">Curriculum focus: ${role.curriculum.slice(0, 3).join('; ')}.</p>
+        </div>
+        <div class="tab-panel ${activeTab === 'readiness' ? 'active' : ''}" id="readiness-panel">
+          <div class="progress-label"><span>Readiness checks</span><span>${progress.checked}/${progress.total}</span></div>
+          <div class="progress-shell"><div class="progress-bar" style="width: ${progress.percent}%"></div></div>
+          <div class="readiness">
+            ${role.readiness.map((item, index) => {
+              const key = checkKey(role.id, index);
+              const checked = storageGet(key) === 'true';
+              return `<label class="check-row">
+                <input type="checkbox" data-check-key="${key}" ${checked ? 'checked' : ''}>
+                <span>${item}</span>
+              </label>`;
+            }).join('')}
+          </div>
+        </div>
+        <div class="tab-panel ${activeTab === 'certs' ? 'active' : ''}" id="certs-panel">
+          <ul class="detail-list">
+            ${role.certs.map(cert => `<li class="${cert.type === 'required' || cert.type === 'conditional' ? 'coral' : 'amber'}"><span><strong>${cert.name}</strong>: ${cert.note}</span></li>`).join('')}
+          </ul>
+        </div>
+        <div class="tab-panel ${activeTab === 'moves' ? 'active' : ''}" id="moves-panel">
+          ${relatedMoves.length ? relatedMoves.map(move => {
+            const from = getRole(move.from);
+            const to = getRole(move.to);
+            const direction = move.from === role.id ? `${from.title} -> ${to.title}` : `${from.title} -> ${to.title}`;
+            return `<div class="move-card">
+              <strong>${moveLabel(move.type)}: ${direction}</strong>
+              <p>${move.label}</p>
+            </div>`;
+          }).join('') : '<p class="small-note">No moves match the current filter.</p>'}
+        </div>
+      `;
+
+      roleDetail.querySelectorAll('.tab-btn').forEach(button => {
+        button.addEventListener('click', () => {
+          activeTab = button.dataset.tab;
+          renderRoleDetail();
+        });
+      });
+
+      roleDetail.querySelectorAll('input[type="checkbox"]').forEach(input => {
+        input.addEventListener('change', () => {
+          storageSet(input.dataset.checkKey, input.checked ? 'true' : 'false');
+          renderRoleDetail();
+        });
+      });
+    }
+
+    function checkKey(roleId, index) {
+      return `career-path:${roleId}:ready:${index}`;
+    }
+
+    function getProgress(role) {
+      const total = role.readiness.length;
+      const checked = role.readiness.reduce((count, _, index) => {
+        return count + (storageGet(checkKey(role.id, index)) === 'true' ? 1 : 0);
+      }, 0);
+      return { total, checked, percent: total ? Math.round((checked / total) * 100) : 0 };
+    }
+
+    function renderAnalytics() {
+      const role = getRole(selectedRoleId);
+      const visual = roleVisuals[selectedRoleId];
+      if (!visual) return;
+
+      chartCaption.textContent = `${role.title}: curriculum emphasis by readiness area.`;
+      if (!visual.metrics[activeEmphasisKey]) {
+        activeEmphasisKey = Object.keys(visual.metrics)[0];
+      }
+      const sortedMetrics = Object.entries(visual.metrics).sort((a, b) => b[1] - a[1]);
+      const dominant = sortedMetrics[0];
+      const growthEdge = sortedMetrics[sortedMetrics.length - 1];
+      const activeDetail = emphasisDetails[activeEmphasisKey];
+      emphasisSummary.innerHTML = `
+        <article class="emphasis-card">
+          <span>Dominant emphasis</span>
+          <strong>${dominant[0]} ${dominant[1]}%</strong>
+          <p>${emphasisDetails[dominant[0]].detail}</p>
+        </article>
+        <article class="emphasis-card">
+          <span>Growth edge</span>
+          <strong>${growthEdge[0]} ${growthEdge[1]}%</strong>
+          <p>This is usually the best development conversation area for the selected role.</p>
+        </article>
+        <article class="emphasis-card">
+          <span>Role proof</span>
+          <strong>${role.title}</strong>
+          <p>${visual.proof}</p>
+        </article>
+      `;
+      readinessChart.innerHTML = Object.entries(visual.metrics).map(([label, value]) => `
+        <div class="bar-row">
+          <span>${label}</span>
+          <div class="bar-shell" aria-hidden="true"><div class="bar-fill" style="width:${value}%"></div></div>
+          <span>${value}%</span>
+        </div>
+      `).join('');
+      emphasisDetail.innerHTML = `
+        <h4>${activeDetail.title}</h4>
+        <p>${activeDetail.detail}</p>
+        <p><b>Readiness proof:</b> ${activeDetail.proof}</p>
+        <div class="emphasis-spark" aria-label="${role.title} emphasis mini chart">
+          ${Object.entries(visual.metrics).map(([label, value]) => `
+            <div class="spark-bar">
+              <span style="height:${Math.max(8, value)}%"></span>
+              <span>${label}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      emphasisHotspots.innerHTML = Object.entries(visual.metrics).map(([label, value]) => `
+        <button class="emphasis-hotspot" type="button" data-emphasis-key="${label}" aria-pressed="${label === activeEmphasisKey}">
+          <strong>${label} ${value}%</strong>
+          ${emphasisDetails[label].title}
+        </button>
+      `).join('');
+      emphasisHotspots.querySelectorAll('[data-emphasis-key]').forEach(button => {
+        button.addEventListener('click', () => {
+          activeEmphasisKey = button.dataset.emphasisKey;
+          renderAnalytics();
+        });
+      });
+
+      const tableRoles = orderedRoles();
+      roleComparisonTable.innerHTML = `
+        <table class="role-table">
+          <colgroup>
+            <col style="width:7%">
+            <col style="width:16%">
+            <col style="width:25%">
+            <col style="width:27%">
+            <col style="width:25%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Role</th>
+              <th>Primary Focus</th>
+              <th>Proof of Readiness</th>
+              <th>Credential Signals</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${tableRoles.map(item => {
+              const itemVisual = roleVisuals[item.id];
+              return `<tr>
+                <td>${item.level}</td>
+                <td><strong>${item.title}</strong><br><span class="small-note">${item.band}</span></td>
+                <td>${itemVisual ? itemVisual.tagline : item.summary}</td>
+                <td>${itemVisual ? itemVisual.proof : item.readiness[0]}</td>
+                <td>${item.certs.slice(0, 3).map(cert => cert.name).join(', ')}</td>
+              </tr>`;
+            }).join('')}
+            <tr>
+              <td>Next</td>
+              <td><strong>Director of Facilities</strong><br><span class="small-note">Executive facilities strategy</span></td>
+              <td>${roleVisuals.director.tagline}</td>
+              <td>${roleVisuals.director.proof}</td>
+              <td>IFMA CFM, OSHA 30, root cause, capital planning, enterprise leadership</td>
+            </tr>
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderRoleVisualGrid() {
+      const profileRoles = [...orderedRoles(), { id: 'director', title: 'Director of Facilities', summary: 'Executive facilities strategy beyond the current map.' }];
+      roleVisualGrid.innerHTML = profileRoles.map(role => {
+        const visual = roleVisuals[role.id];
+        const isSelectable = role.id !== 'director';
+        return `<${isSelectable ? 'button' : 'article'} class="role-profile-card" ${isSelectable ? `type="button" data-profile-role="${role.id}" aria-pressed="${role.id === selectedRoleId}"` : ''}>
+          <img src="${visual.image}" alt="${role.title} profile graphic.">
+          <div class="role-profile-body">
+            <h3>${role.title}</h3>
+            <p>${visual.tagline}</p>
+          </div>
+        </${isSelectable ? 'button' : 'article'}>`;
+      }).join('');
+
+      roleVisualGrid.querySelectorAll('[data-profile-role]').forEach(button => {
+        button.addEventListener('click', () => {
+          selectedRoleId = button.dataset.profileRole;
+          activeTab = 'overview';
+          renderRoleMap();
+          renderRoleDetail();
+          renderAnalytics();
+          renderRoleVisualGrid();
+        });
+      });
+    }
+
+    function findPath(startId, targetId) {
+      if (startId === targetId) return [];
+      const queue = [[startId, []]];
+      const visited = new Set([startId]);
+
+      while (queue.length) {
+        const [roleId, path] = queue.shift();
+        const nextMoves = moves.filter(move => move.from === roleId);
+        for (const move of nextMoves) {
+          if (visited.has(move.to)) continue;
+          const nextPath = [...path, move];
+          if (move.to === targetId) return nextPath;
+          visited.add(move.to);
+          queue.push([move.to, nextPath]);
+        }
+      }
+      return null;
+    }
+
+    function renderPathBuilder() {
+      const startId = currentRoleSelect.value;
+      const targetId = targetRoleSelect.value;
+      const path = findPath(startId, targetId);
+      const start = getRole(startId);
+      const target = getRole(targetId);
+
+      if (startId === targetId) {
+        pathSteps.innerHTML = `<div class="step-card"><span class="step-number">1</span><div><h3>${start.title}</h3><p>You selected the same current and target role. Use the readiness checklist in the role panel to plan growth inside the role.</p></div></div>`;
+        gapPanel.innerHTML = `<h3>Current role focus</h3><p class="small-note">${start.readiness[0]}</p>`;
+        return;
+      }
+
+      if (!path) {
+        pathSteps.innerHTML = `<div class="step-card"><span class="step-number">!</span><div><h3>No direct path configured</h3><p>Use a manager conversation to define the bridge from ${start.title} to ${target.title}.</p></div></div>`;
+        gapPanel.innerHTML = `<h3>Discussion prompts</h3><ul class="detail-list"><li>Which outcomes prove readiness?</li><li class="amber">Which certifications are required by the target role?</li><li class="coral">Which experience gaps need a stretch assignment?</li></ul>`;
+        return;
+      }
+
+      pathSteps.innerHTML = path.map((move, index) => {
+        const from = getRole(move.from);
+        const to = getRole(move.to);
+        return `<article class="step-card">
+          <span class="step-number">${index + 1}</span>
+          <div>
+            <h3>${from.title} -> ${to.title}</h3>
+            <p>${move.label}</p>
+            <div class="tag-row">
+              <span class="tag ${move.type === 'promotion' ? 'recommended' : ''}">${moveLabel(move.type)}</span>
+              ${move.certs.map(cert => `<span class="tag ${cert.includes('required') ? 'required' : 'recommended'}">${cert}</span>`).join('')}
+            </div>
+          </div>
+        </article>`;
+      }).join('');
+
+      const evidence = [...new Set(path.flatMap(move => move.evidence))];
+      const certs = [...new Set(path.flatMap(move => move.certs))];
+      gapPanel.innerHTML = `
+        <h3>Evidence to gather</h3>
+        <ul class="detail-list">
+          ${evidence.slice(0, 7).map((item, index) => `<li class="${index % 3 === 1 ? 'amber' : ''}">${item}</li>`).join('')}
+        </ul>
+        <h3 style="margin-top:16px">Credential gaps</h3>
+        <div class="tag-row">${certs.map(cert => `<span class="tag recommended">${cert}</span>`).join('')}</div>
+      `;
+    }
+
+    function getCertType(cert) {
+      const level = cert.level.toLowerCase();
+      if (level.includes('conditional') || level.includes('property need') || level.includes('regulated')) return 'conditional';
+      if (['CAMT', 'IFMA FMP', 'IFMA CFM', 'CAM / CAPS', 'Incident Investigation / JHA', 'Root Cause / ISO 45001 Awareness'].includes(cert.name)) return 'leadership';
+      if (cert.category === 'required') return 'required';
+      return 'recommended';
+    }
+
+    function renderCertGrid() {
+      const activeCert = certifications.find(cert => cert.name === activeCertName) || certifications[0];
+      const plan = certificationPlans[activeCert.name];
+      const activeType = getCertType(activeCert);
+      certGrid.innerHTML = `
+        <div class="cert-layout">
+          <aside class="cert-list-panel">
+            <div class="cert-legend" aria-label="Certification type legend">
+              ${Object.entries(certTypeMeta).map(([key, meta]) => `
+                <span><i class="cert-mark ${key}" aria-hidden="true"></i>${meta.label}</span>
+              `).join('')}
+            </div>
+            <div class="cert-button-list" role="group" aria-label="Certification options">
+              ${certifications.map(cert => {
+                const type = getCertType(cert);
+                return `<button class="cert-card type-${type}" type="button" data-cert-name="${cert.name}" aria-pressed="${cert.name === activeCert.name}">
+                  <div class="cert-level"><span class="cert-mark ${type}"></span>${certTypeMeta[type].label}</div>
+                  <h3>${cert.name}</h3>
+                  <p>${cert.level}</p>
+                </button>`;
+              }).join('')}
+            </div>
+          </aside>
+          <article class="cert-detail-panel" aria-live="polite">
+            <div>
+              <div class="cert-level"><span class="cert-mark ${activeType}"></span>${certTypeMeta[activeType].label} - ${activeCert.level}</div>
+              <h3>${activeCert.name}</h3>
+              <p>${activeCert.description}</p>
+              <div class="cert-detail-grid">
+                <div class="cert-fact"><strong>Who should target it</strong>${plan.audience}</div>
+                <div class="cert-fact"><strong>Time requirement</strong>${plan.time}</div>
+                <div class="cert-fact"><strong>Test requirement</strong>${plan.test}</div>
+              </div>
+            </div>
+            <aside class="cert-prep-card">
+              <strong>Prep strategy</strong>
+              ${plan.prep}
+              <div style="margin-top:12px">
+                <a href="${activeCert.source}" ${activeCert.source.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>Open reference</a>
+              </div>
+            </aside>
+          </article>
+        </div>
+      `;
+
+      certGrid.querySelectorAll('[data-cert-name]').forEach(button => {
+        button.addEventListener('click', () => {
+          activeCertName = button.dataset.certName;
+          renderCertGrid();
+        });
+      });
+    }
+
+    function renderModuleGroups(groups) {
+      return groups.map(group => `
+        <div class="module-group">
+          <strong>${group.label}</strong>
+          <ul class="module-list">
+            ${group.items.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function renderSimpleList(items) {
+      return `<ul class="module-list">${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
+    }
+
+    function renderHandoutTiles(handouts) {
+      return `
+        <div class="handout-grid">
+          ${handouts.map(handout => `
+            <button class="handout-tile" type="button" data-lightbox-image="${handout.image}" data-lightbox-title="${handout.title}">
+              <img src="${handout.image}" alt="${handout.title} handout preview.">
+              <strong>${handout.title}</strong>
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function openLightbox(image, title) {
+      lightboxImage.src = image;
+      lightboxImage.alt = `${title} full-size preview.`;
+      lightboxCaption.textContent = title;
+      lightbox.hidden = false;
+      lightboxClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      lightboxImage.src = '';
+      lightboxImage.alt = '';
+      lightboxCaption.textContent = '';
+    }
+
+    function renderRoadmapView() {
+      if (roadmapView === 'calendar') {
+        const months = ['Pre-start', 'Month 1', 'Month 2', 'Month 3', 'Months 4-6'];
+        const activeHotspot = calendarHotspots.find(item => item.id === selectedCalendarHotspot) || calendarHotspots[1];
+        return `
+          <div class="calendar-layout">
+            <div class="calendar-grid">
+              ${months.map(month => `
+                <section class="calendar-month">
+                  <strong>${month}</strong>
+                  ${calendarHotspots.filter(item => item.month === month).map(item => `
+                    <button class="hotspot" type="button" data-calendar-hotspot="${item.id}" aria-pressed="${item.id === activeHotspot.id}">
+                      ${item.label}<span>${item.day}</span>
+                    </button>
+                  `).join('')}
+                </section>
+              `).join('')}
+            </div>
+            <aside class="calendar-detail" aria-live="polite">
+              <span class="phase-kicker">${activeHotspot.label}</span>
+              <h4>${activeHotspot.title}</h4>
+              <p class="small-note">${activeHotspot.details}</p>
+              <div class="module-group">
+                <strong>Hotspot evidence</strong>
+                ${renderSimpleList(activeHotspot.evidence)}
+              </div>
+            </aside>
+          </div>
+        `;
+      }
+
+      if (roadmapView === 'weekly') {
+        return `
+          <div class="week-grid">
+            ${weeklyRoadmap.map(week => `
+              <section class="week-card">
+                <div class="week-visual"><img src="${week.image}" alt="${week.title} visual support."></div>
+                <span class="phase-kicker">${week.period}</span>
+                <h4>${week.title}</h4>
+                ${renderSimpleList(week.items)}
+              </section>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      return `
+        <div class="phase-grid">
+          ${curriculumRoadmap.map(phase => `
+            <section class="phase-card">
+              <div class="phase-visual"><img src="${phase.image}" alt="${phase.title} visual support."></div>
+              <span class="phase-kicker">${phase.period}</span>
+              <h4>${phase.title}</h4>
+              <p class="small-note">${phase.focus}</p>
+              ${renderModuleGroups(phase.groups)}
+            </section>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderGateGrid() {
+      return `
+        <div class="gate-grid">
+          ${mandatoryTrainingGates.map(gate => `
+            <article class="gate-tile" tabindex="0">
+              <strong>${gate.name}</strong>
+              <span class="gate-timing">${gate.timing}</span>
+              <div class="gate-detail">
+                <b>${gate.audience}</b><br>${gate.details}
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderDeepDiveContent() {
+      if (deepDiveView === 'cadence') {
+        return `
+          <div class="cadence-grid">
+            ${cadenceExpectations.map(entry => `
+              <section class="cadence-card">
+                <h5>${entry.cadence}</h5>
+                ${renderSimpleList(entry.items)}
+              </section>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (deepDiveView === 'detail') {
+        return `
+          <div class="role-deep-grid">
+            ${roleCurriculumDetails.map(detail => `
+              <section class="deep-card">
+                <span class="deep-kicker">${detail.role}</span>
+                <h4>${detail.purpose}</h4>
+                ${renderModuleGroups(detail.blocks)}
+              </section>
+            `).join('')}
+          </div>
+          <div class="module-group">
+            <strong>Facilities Manager to General Manager budget bridge</strong>
+          </div>
+          <div class="budget-grid">
+            ${budgetingCourses.map(course => `
+              <section class="budget-card">
+                <h5>${course.title}</h5>
+                ${renderSimpleList(course.items)}
+              </section>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      return `
+        <div class="catalog-grid">
+          ${curriculumCatalog.map(group => `
+            <section class="catalog-card">
+              <h5>${group.title}</h5>
+              ${renderSimpleList(group.items)}
+            </section>
+          `).join('')}
+        </div>
+        <div class="module-group">
+          <strong>Recommended budgeting courses for Facilities Managers moving toward General Manager</strong>
+        </div>
+        <div class="budget-grid">
+          ${budgetingCourses.map(course => `
+            <section class="budget-card">
+              <h5>${course.title}</h5>
+              ${renderSimpleList(course.items)}
+            </section>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderPracticeModules() {
+      const activeModule = practiceModules[activePracticeIndex] || practiceModules[0];
+      return `
+        <div class="practice-shell">
+          <div class="practice-list" role="group" aria-label="Practice modules">
+            ${practiceModules.map((module, index) => `
+              <button class="practice-option" type="button" data-practice-index="${index}" aria-pressed="${index === activePracticeIndex}">
+                ${module.title}
+              </button>
+            `).join('')}
+          </div>
+          <section class="practice-detail" aria-live="polite">
+            <div class="practice-copy">
+              <h4>${activeModule.title}</h4>
+              <p class="small-note">${activeModule.summary}</p>
+              ${renderModuleGroups(activeModule.groups)}
+            </div>
+            <div class="practice-media-grid" aria-label="Related job aids and posters">
+              ${(activeModule.aids || []).map(aid => `
+                <button class="practice-media-card handout-tile" type="button" data-lightbox-image="${aid.image}" data-lightbox-title="${aid.title}">
+                  <img src="${aid.image}" alt="${aid.title} job aid.">
+                  <strong>${aid.title}</strong>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderInventoryPmHandouts() {
+      return `
+        <div class="handout-section">
+          <div class="catalog-grid">
+            <section class="catalog-card">
+              <h5>Inventory essentials</h5>
+              ${renderSimpleList(['Label/bin standards', 'PAR level planning', 'Daily returns and weekly audits'])}
+            </section>
+            <section class="catalog-card">
+              <h5>Preventive maintenance essentials</h5>
+              ${renderSimpleList(['Annual PM tasks', 'Maintenance prevents incidents', 'Documentation and trained-personnel boundaries'])}
+            </section>
+            <section class="catalog-card">
+              <h5>How managers use these</h5>
+              ${renderSimpleList(['Coach consistent routines', 'Audit with visual examples', 'Connect inventory and PM habits to resident outcomes and cost control'])}
+            </section>
+          </div>
+          ${renderHandoutTiles(inventoryPmHandouts)}
+        </div>
+      `;
+    }
+
+    function renderCustomerService() {
+      return `
+        <div class="service-grid">
+          ${customerServiceModules.map((module, index) => `
+            <section class="service-card">
+              <span class="phase-kicker">Service ${index + 1}</span>
+              <h4>${module.title}</h4>
+              <p class="small-note">${module.focus}</p>
+              ${renderSimpleList(module.items)}
+            </section>
+          `).join('')}
+        </div>
+        <div class="module-group">
+          <strong>Reference PDF</strong>
+          <p class="small-note"><a href="assets/customer-service-for-facilities-teams.pdf" target="_blank" rel="noopener">Open Customer Service for Facilities Teams PDF</a></p>
+        </div>
+      `;
+    }
+
+    function renderRaciChart() {
+      const columns = [
+        ['fm', 'FM'],
+        ['rfm', 'RFM'],
+        ['gm', 'GM'],
+        ['ld', 'L&D'],
+        ['hr', 'HR'],
+        ['exec', 'Director/SVP']
+      ];
+      return `
+        <div class="raci-legend">
+          <span><b class="raci-chip r">R</b>Responsible</span>
+          <span><b class="raci-chip a">A</b>Accountable</span>
+          <span><b class="raci-chip c">C</b>Consulted</span>
+          <span><b class="raci-chip i">I</b>Informed</span>
+        </div>
+        <div class="raci-chart-wrap">
+          <table class="raci-chart">
+            <thead>
+              <tr>
+                <th>Activity</th>
+                ${columns.map(([, label]) => `<th>${label}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${raciRows.map(row => `
+                <tr>
+                  <td>${row.activity}</td>
+                  ${columns.map(([key]) => `<td><span class="raci-chip ${row[key].toLowerCase()}">${row[key]}</span></td>`).join('')}
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderAccountability() {
+      const activeOwner = raciAccountability[activeAccountabilityIndex] || raciAccountability[0];
+      const activeKpi = programKpis[activeKpiIndex] || programKpis[0];
+      return `
+        <div class="accountability-shell">
+          <div>
+            <div class="accountability-step"><strong>Owner lane</strong>Role-by-role accountability ownership.</div>
+            <div class="accountability-list" role="group" aria-label="Accountability owners">
+              ${raciAccountability.map((entry, index) => `
+                <button class="accountability-option" type="button" data-accountability-index="${index}" aria-pressed="${index === activeAccountabilityIndex}">
+                  ${entry.owner}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <section class="accountability-detail" aria-live="polite">
+            <span class="owner-badge">${activeOwner.lane}</span>
+            <h4>${activeOwner.owner}</h4>
+            <div class="kpi-strip">
+              <div class="kpi-pill"><strong>${activeOwner.focus}</strong>Focus</div>
+              <div class="kpi-pill"><strong>${activeOwner.cadence}</strong>Cadence</div>
+            </div>
+            ${renderSimpleList(activeOwner.items)}
+          </section>
+          <aside class="kpi-panel">
+            <div class="accountability-step"><strong>Success measure</strong>Outcome evidence tied to onboarding quality.</div>
+            <div class="kpi-detail-card" aria-live="polite">
+              <strong>${activeKpi.value}</strong>
+              <p>${activeKpi.label}</p>
+              <p><b>Owner:</b> ${activeKpi.owner}</p>
+              <p>${activeKpi.detail}</p>
+            </div>
+            <div class="metric-grid" role="group" aria-label="Success measures">
+              ${programKpis.map((kpi, index) => `
+                <button class="metric-button" type="button" data-kpi-index="${index}" aria-pressed="${index === activeKpiIndex}">
+                  <strong>${kpi.value}</strong>${kpi.label}
+                </button>
+              `).join('')}
+            </div>
+          </aside>
+        </div>
+      `;
+    }
+
+    function bindCurriculumInteractions() {
+      curriculumMatrix.querySelectorAll('[data-roadmap-view]').forEach(button => {
+        button.addEventListener('click', () => {
+          roadmapView = button.dataset.roadmapView;
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-calendar-hotspot]').forEach(button => {
+        button.addEventListener('click', () => {
+          selectedCalendarHotspot = button.dataset.calendarHotspot;
+          roadmapView = 'calendar';
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-deep-view]').forEach(button => {
+        button.addEventListener('click', () => {
+          deepDiveView = button.dataset.deepView;
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-practice-index]').forEach(button => {
+        button.addEventListener('click', () => {
+          activePracticeIndex = Number(button.dataset.practiceIndex);
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-accountability-index]').forEach(button => {
+        button.addEventListener('click', () => {
+          activeAccountabilityIndex = Number(button.dataset.accountabilityIndex);
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-kpi-index]').forEach(button => {
+        button.addEventListener('click', () => {
+          activeKpiIndex = Number(button.dataset.kpiIndex);
+          renderCurriculumMatrix();
+        });
+      });
+      curriculumMatrix.querySelectorAll('[data-lightbox-image]').forEach(button => {
+        button.addEventListener('click', () => {
+          openLightbox(button.dataset.lightboxImage, button.dataset.lightboxTitle);
+        });
+      });
+    }
+
+    function renderCurriculumMatrix() {
+      curriculumMatrix.innerHTML = `
+        <article class="curriculum-band">
+          <div class="band-head">
+            <div>
+              <h3>Six-Month Onboarding Roadmap</h3>
+              <p>Use this as the shared spine for Porters, Technicians, Leads, Managers, GMs, and RFMs across timeline, weekly, and calendar views.</p>
+            </div>
+            <div class="mini-segmented" role="group" aria-label="Roadmap view">
+              <button type="button" data-roadmap-view="timeline" aria-pressed="${roadmapView === 'timeline'}">Timeline</button>
+              <button type="button" data-roadmap-view="weekly" aria-pressed="${roadmapView === 'weekly'}">Weekly</button>
+              <button type="button" data-roadmap-view="calendar" aria-pressed="${roadmapView === 'calendar'}">Calendar</button>
+            </div>
+          </div>
+          ${renderRoadmapView()}
+        </article>
+
+        <article class="curriculum-band">
+          <h3>Mandatory Training Gates</h3>
+          <p>Hover or tab into a gate to reveal the full detail. On mobile, details stay visible so employees do not have to guess.</p>
+          ${renderGateGrid()}
+        </article>
+
+        <article class="curriculum-band">
+          <div class="band-head">
+            <div>
+              <h3>Role Curriculum Deep Dive</h3>
+              <p>Toggle between a complete catalog, daily/weekly/monthly expectations, and the detailed role-by-role curriculum.</p>
+            </div>
+            <div class="mini-segmented" role="group" aria-label="Curriculum deep dive view">
+              <button type="button" data-deep-view="catalog" aria-pressed="${deepDiveView === 'catalog'}">Catalog</button>
+              <button type="button" data-deep-view="cadence" aria-pressed="${deepDiveView === 'cadence'}">Cadence</button>
+              <button type="button" data-deep-view="detail" aria-pressed="${deepDiveView === 'detail'}">Details</button>
+            </div>
+          </div>
+          ${renderDeepDiveContent()}
+        </article>
+
+        <article class="curriculum-band">
+          <h3>Hands-On Practice Modules</h3>
+          <p>Practice detail draws from the inventory, preventive maintenance, and manager coaching materials.</p>
+          ${renderPracticeModules()}
+        </article>
+
+        <article class="curriculum-band">
+          <h3>Inventory and PM Handouts</h3>
+          <p>Small visual tiles keep the job aids easy to scan while preserving full-size review through the image preview.</p>
+          ${renderInventoryPmHandouts()}
+        </article>
+
+        <article class="curriculum-band">
+          <h3>Customer Service for Facilities Teams</h3>
+          <p>Customer service habits help facilities employees turn technical work into a better resident experience.</p>
+          ${renderCustomerService()}
+        </article>
+
+        <article class="curriculum-band">
+          <h3>Accountability and Success Measures</h3>
+          <p>Owner responsibilities and success measures are paired for onboarding accountability.</p>
+          ${renderAccountability()}
+          <div class="module-group">
+            <strong>RACI chart</strong>
+          </div>
+          ${renderRaciChart()}
+        </article>
+      `;
+      bindCurriculumInteractions();
+    }
+
+    function renderSources() {
+      sourceGrid.innerHTML = sources.map(source => `
+        <article class="source-card">
+          <strong>${source.title}</strong>
+          <a href="${source.href}" ${source.href.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>Open source</a>
+          <p>${source.text}</p>
+        </article>
+      `).join('');
+    }
+
+    function setMoveFilter(nextFilter) {
+      moveFilter = nextFilter;
+      document.querySelectorAll('[data-move-filter]').forEach(button => {
+        button.setAttribute('aria-pressed', button.dataset.moveFilter === moveFilter ? 'true' : 'false');
+      });
+      activeTab = 'moves';
+      renderRoleDetail();
+    }
+
+    function resetChecks() {
+      let removed = 0;
+      roles.forEach(role => {
+        role.readiness.forEach((_, index) => {
+          if (storageRemove(checkKey(role.id, index))) removed += 1;
+        });
+      });
+      activeTab = 'readiness';
+      renderRoleDetail();
+      renderAnalytics();
+      if (resetStatus) {
+        resetStatus.textContent = `Checks reset for all roles.`;
+        window.setTimeout(() => {
+          resetStatus.textContent = '';
+        }, 2600);
+      }
+      return removed;
+    }
+
+    document.querySelectorAll('[data-move-filter]').forEach(button => {
+      button.addEventListener('click', () => setMoveFilter(button.dataset.moveFilter));
+    });
+
+    document.getElementById('buildPathBtn').addEventListener('click', () => {
+      renderPathBuilder();
+      document.querySelector('.path-builder-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    document.getElementById('resetChecksBtn').addEventListener('click', resetChecks);
+    currentRoleSelect.addEventListener('change', renderPathBuilder);
+    targetRoleSelect.addEventListener('change', renderPathBuilder);
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
+    });
+
+    renderSelects();
+    renderRoleMap();
+    renderRoleDetail();
+    renderRoleVisualGrid();
+    renderAnalytics();
+    renderPathBuilder();
+    renderCertGrid();
+    renderCurriculumMatrix();
+    renderSources();
+  </script>
+</body>
+</html>
